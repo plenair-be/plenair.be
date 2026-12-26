@@ -1,0 +1,34 @@
+/* === Zetels en stemkleuren === */
+html:not(.dark){color-scheme:only light}
+
+:root{--ja:#0f7d5e;--nee:#c8323f;--onth:#66758b;--teken:#fff;--leeg:#c5d0dd}html.dark{--ja:#3ccb9f;--nee:#ff8089;--onth:#b3c1d4;--teken:#011736;--leeg:#3d587b}
+.seatJ{fill:var(--ja)}.seatN{fill:var(--nee)}.seatO{fill:var(--onth)}
+.segments{height:12px}.segments i:first-child,.legend span:first-child:before{background:var(--ja)}.segments i:nth-child(2),.legend span:nth-child(2):before{background:var(--nee)}.segments i:nth-child(3),.legend span:nth-child(3):before{background:var(--onth)}
+.legend{color:var(--ink);font-weight:600}.legend span:before{width:11px;height:11px}
+.voted.seatJ{background:var(--ja)}.voted.seatN{background:var(--nee)}.voted.seatO{background:var(--onth)}.voted{color:var(--teken)}
+.hall circle.dim,.hall .tekens .dim{opacity:.14}.hall circle.on{stroke:var(--ink);stroke-width:1.5}.tekens{pointer-events:none}
+.tekens path,.tekensleutel path{fill:none;stroke:var(--teken);stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+.dark .hall circle.groepszetel:not(.on){stroke:#ffffffa6;stroke-width:.5}
+.dark .dot,.dark .chip>i,.dark .fraction i,.dark .partylist i,.dark .namegrid i,.dark .gnaam i,.dark .regpartijen i{box-shadow:0 0 0 1px #ffffff8c}
+.stemhal{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+.kleurkeuze{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;font-weight:600}.kleurkeuze .switch{flex-wrap:wrap}.kleurkeuze .switch button{padding:8px 14px}
+.lidkeuze{display:flex;align-items:center;gap:12px;margin:14px 0 18px;font-size:1rem;font-weight:600}.lidkeuze select{margin:0;flex:0 1 320px;min-width:0}
+.tekensleutel{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:14px 0 0;padding:0;font-weight:600}.tekensleutel li{display:flex;align-items:center;gap:8px;margin:0;padding:0}.tekensleutel svg{width:24px;height:24px;stroke:none}
+.groeplijst{list-style:none;margin:16px 0 0;padding:0}.groeplijst li{margin:0;padding:0;border-top:1px solid var(--line)}
+.groeplijst button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;width:100%;text-align:left;padding:11px 10px;color:var(--ink)}.groeplijst button:hover{background:var(--pale)}.groeplijst button[aria-pressed=true]{background:var(--pale);box-shadow:inset 4px 0 var(--orange)}
+.gnaam i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:9px;vertical-align:-1px}.gnaam b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.gnaam small,.gleden{color:var(--muted);font-size:.9375rem}.gleden{grid-column:1/-1}
+.gtel{display:flex;flex-wrap:wrap;gap:2px 14px;font-weight:600;justify-content:flex-end}.telJ{color:#0b6a4f}.telN{color:#ac2432}.telO{color:var(--muted)}.dark .telJ{color:#7fe6c6}.dark .telN{color:#ffb3b9}
+.balk{grid-column:1/-1;display:flex;gap:2px;height:10px;border-radius:5px;overflow:hidden}.balkJ{background:var(--ja)}.balkN{background:var(--nee)}.balkO{background:var(--onth)}
+.stemhal .note{margin:14px 0 0;font-size:.9375rem;color:var(--muted)}.stemhal .note a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+/* Regeringsteller */
+#regering{display:none}body[data-page=overzicht] #regering{display:block;width:min(43%,490px);margin-left:auto;padding:22px 0}
+body[data-page=overzicht] .banner{gap:36px}body[data-page=overzicht] .intro{width:auto;flex:1 1 0;min-width:0}
+#regering>svg{display:block;width:100%;height:auto;stroke:none;margin-top:6px}#regering .blocks path{fill:#011736}.dark #regering .blocks path{fill:#f2f6ff}#regering .desk{fill:var(--orange);pointer-events:none}#regering .desk path{fill:none;stroke:var(--orange);stroke-width:12;stroke-linecap:round}
+.regzetels path{cursor:pointer;stroke:transparent;stroke-width:3}.regzetels .leeg{fill:var(--leeg)}.regzetels path:hover{stroke:var(--ink);stroke-width:2}.regzetels .lid{stroke:var(--ink);stroke-width:4}.dark .regzetels path:not(.leeg):not(.lid):not(:hover){stroke:#ffffff80;stroke-width:1.2}
+.regkop{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px}.regkop h2{font-size:1.25rem}.regkop .switch button{padding:6px 14px}
+.regtekst{min-height:4.6em;margin-top:8px;text-align:center}.regtekst strong{display:block;font-size:1.25rem;line-height:1.25}.regtekst span{display:block;color:var(--muted);margin-top:2px}.reglink{color:var(--link);text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:28px}
+.regpartijen{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:8px}.regpartijen button{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:5px 12px;border:1px solid #8596ab;border-radius:9px;background:var(--panel,#fff);color:var(--ink);font-weight:500}.regpartijen button:hover{background:var(--pale)}.regpartijen [aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--pale)}
+.regpartijen i{width:14px;height:14px;border-radius:4px}.regnoot{font-size:.9375rem;color:var(--muted);text-align:center;margin-top:10px}.regnoot a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:58.19em){body[data-page=overzicht] .banner{display:block}body[data-page=overzicht] .intro{width:100%;padding:24px 0 6px}body[data-page=overzicht] .intro h1{max-width:none}body[data-page=overzicht] #regering{width:100%;max-width:560px;margin:0 auto;padding:14px 0 24px;border-top:1px solid var(--line)}}
+@media(max-width:41.25em){.lidkeuze{flex-wrap:wrap;gap:4px}.lidkeuze select{flex:1 1 100%}.groeplijst button{padding:11px 4px 11px 10px}.kleurkeuze .switch{width:100%}.kleurkeuze .switch button{padding:8px 11px;flex:1 1 auto}.regpartijen button{padding:5px 10px}.groeplijst button{grid-template-columns:minmax(0,1fr)}.gtel{justify-content:flex-start}}
+.omgekeerd{margin:0 0 16px!important;padding:11px 14px;border-left:4px solid var(--orange);background:var(--pale);border-radius:0 8px 8px 0}

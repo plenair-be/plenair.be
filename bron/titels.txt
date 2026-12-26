@@ -1,0 +1,2122 @@
+# Korte titels van de dossiers: Nederlands, Frans, Duits, Engels. De eerste regel is de kop uit koppen.js.
+# Ontbreekt een titel, dan toont de site de Franse titel van de Kamer of anders de Nederlandse.
+
+Wijziging van de regels over zwangerschapsafbreking
+Modification des règles sur l’interruption de grossesse
+Änderung der Regeln zum Schwangerschaftsabbruch
+Changes to the rules on abortion
+
+Voorstel om de abortuswet te actualiseren
+Proposition d’actualisation de la loi sur l’avortement
+Vorschlag zur Aktualisierung des Abtreibungsgesetzes
+Proposal to update the abortion law
+
+Greenwashing tegengaan
+Lutter contre le greenwashing
+Greenwashing bekämpfen
+Tackling greenwashing
+
+Niet-digitaal alternatief bij websites van de overheid
+Alternative non numérique aux sites web des services publics
+Nicht digitale Alternative zu Websites der Behörden
+Non-digital alternative to government websites
+
+Erfenis alsnog aanvaarden: vermelding in het erfrechtregister
+Accepter finalement une succession : mention au registre successoral
+Erbschaft doch noch annehmen: Eintrag im Erbschaftsregister
+Accepting an inheritance after all: entry in the inheritance register
+
+Giften aan vzw’s en stichtingen zonder toestemming van de minister
+Dons aux ASBL et aux fondations sans autorisation du ministre
+Schenkungen an VoG und Stiftungen ohne ministerielle Genehmigung
+Donations to non-profits and foundations without ministerial approval
+
+Nieuw boek over bijzondere contracten in het Burgerlijk Wetboek
+Nouveau livre sur les contrats spéciaux dans le Code civil
+Neues Buch über besondere Verträge im Zivilgesetzbuch
+New book on special contracts in the Civil Code
+
+Geen ontvangstbewijs en fiscaal dagboek meer voor vrije beroepen
+Plus de reçu ni de journal fiscal pour les professions libérales
+Keine Quittung und kein Steuerjournal mehr für freie Berufe
+No more receipts and tax journal for the liberal professions
+
+Vrije openingsuren en aanpak van imagoverlagende zaken
+Heures d’ouverture libres et lutte contre les commerces qui dévalorisent le quartier
+Freie Öffnungszeiten und Vorgehen gegen imageschädigende Geschäfte
+Free opening hours and action against shops that harm an area’s image
+
+Winkels open tot 22 uur en geen verplichte rustdag
+Magasins ouverts jusqu’à 22 heures et plus de jour de repos obligatoire
+Geschäfte bis 22 Uhr geöffnet und kein verpflichtender Ruhetag
+Shops open until 10 p.m. and no compulsory closing day
+
+Personeel van lokale besturen ruimer uitlenen
+Élargir la mise à disposition du personnel des administrations locales
+Personal lokaler Behörden leichter verleihen
+Wider options for seconding local government staff
+
+Nieuwe regels voor het opnemen van zorgverlof
+Nouvelles règles pour prendre le congé d’aidant
+Neue Regeln für den Pflegeurlaub
+New rules for taking carer’s leave
+
+Hervorming van de personenbelasting
+Réforme de l’impôt des personnes physiques
+Reform der Steuer der natürlichen Personen
+Reform of personal income tax
+
+Beroepstermijn bij de selectie van grondafhandelaars op Brussels Airport
+Délai de recours lors de la sélection des sociétés d’assistance en escale à Brussels Airport
+Rechtsmittelfrist bei der Auswahl der Bodenabfertiger am Brussels Airport
+Appeal period in the selection of ground handlers at Brussels Airport
+
+Consumentenombudsdienst bevoegd voor geschillen met syndici
+Service de médiation pour le consommateur compétent pour les litiges avec les syndics
+Verbraucherombudsdienst zuständig für Streitigkeiten mit Hausverwaltungen
+Consumer Mediation Service to handle disputes with property managers
+
+Geldigheidsduur van de identiteitskaart voor 75-plussers
+Durée de validité de la carte d’identité pour les 75 ans et plus
+Gültigkeitsdauer des Personalausweises für Personen ab 75
+Validity of the identity card for people aged 75 and over
+
+Akkoord met Moldavië over werk voor gezinsleden van diplomaten
+Accord avec la Moldavie sur le travail des membres de la famille de diplomates
+Abkommen mit Moldau über die Erwerbstätigkeit von Familienangehörigen von Diplomaten
+Agreement with Moldova on work for diplomats’ family members
+
+Akkoord met Oeganda over werk voor gezinsleden van diplomaten
+Accord avec l’Ouganda sur le travail des membres de la famille de diplomates
+Abkommen mit Uganda über die Erwerbstätigkeit von Familienangehörigen von Diplomaten
+Agreement with Uganda on work for diplomats’ family members
+
+Geen termijnen meer om intrekking van de beschermingsstatus te vragen
+Plus de délais pour demander le retrait du statut de protection
+Keine Fristen mehr für den Antrag auf Entzug des Schutzstatus
+No more time limits for requesting withdrawal of protection status
+
+Soepeler rouwverlof bij euthanasie en soepeler palliatief verlof
+Congé de deuil plus souple en cas d’euthanasie et congé palliatif plus souple
+Flexiblerer Trauerurlaub bei Sterbehilfe und flexiblerer Palliativurlaub
+More flexible bereavement leave with euthanasia and more flexible palliative leave
+
+Bankuitsluiting tegengaan
+Lutter contre l’exclusion bancaire
+Ausschluss von Bankdiensten bekämpfen
+Tackling bank exclusion
+
+Belastingverdrag met Vietnam: uitwisseling van gegevens
+Convention fiscale avec le Vietnam : échange d’informations
+Steuerabkommen mit Vietnam: Informationsaustausch
+Tax treaty with Vietnam: exchange of information
+
+Akkoord met Kirgizië over visumvrijstelling voor diplomatieke paspoorten
+Accord avec le Kirghizistan sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit Kirgisistan über Visumfreiheit für Diplomatenpässe
+Agreement with Kyrgyzstan on visa exemption for diplomatic passports
+
+Akkoord met Belize over visumvrijstelling voor diplomatieke paspoorten
+Accord avec le Belize sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit Belize über Visumfreiheit für Diplomatenpässe
+Agreement with Belize on visa exemption for diplomatic passports
+
+Akkoord met Mongolië over visumvrijstelling voor diplomatieke paspoorten
+Accord avec la Mongolie sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit der Mongolei über Visumfreiheit für Diplomatenpässe
+Agreement with Mongolia on visa exemption for diplomatic passports
+
+Akkoord met Suriname over visumvrijstelling voor diplomatieke paspoorten
+Accord avec le Suriname sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit Suriname über Visumfreiheit für Diplomatenpässe
+Agreement with Suriname on visa exemption for diplomatic passports
+
+Akkoord met Kazachstan over visumvrijstelling voor diplomatieke paspoorten
+Accord avec le Kazakhstan sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit Kasachstan über Visumfreiheit für Diplomatenpässe
+Agreement with Kazakhstan on visa exemption for diplomatic passports
+
+Centraal register voor het attest van immatriculatie
+Registre central pour l’attestation d’immatriculation
+Zentrales Register für die Registrierungsbescheinigung
+Central register for temporary residence certificates
+
+Eerste aanpassing van de middelenbegroting 2026
+Premier ajustement du budget des Voies et Moyens 2026
+Erste Anpassung des Einnahmenhaushalts 2026
+First adjustment of the 2026 revenue budget
+
+Eerste aanpassing van de uitgavenbegroting 2026
+Premier ajustement du budget des dépenses 2026
+Erste Anpassung des Ausgabenhaushalts 2026
+First adjustment of the 2026 expenditure budget
+
+Klokkenluiders beschermd bij het Rekenhof
+Lanceurs d’alerte protégés à la Cour des comptes
+Schutz von Hinweisgebern beim Rechnungshof
+Whistleblowers protected at the Court of Audit
+
+Akkoord met de VS over het Mardasson Memorial in Bastenaken
+Accord avec les États-Unis sur le Mémorial du Mardasson à Bastogne
+Abkommen mit den USA über das Mardasson-Denkmal in Bastogne
+Agreement with the US on the Mardasson Memorial in Bastogne
+
+Europese regels over het toezicht op banken
+Règles européennes sur la surveillance des banques
+Europäische Regeln für die Bankenaufsicht
+European rules on banking supervision
+
+Fiscale vrijstellingen bij brandweer en hulpdiensten
+Exonérations fiscales pour les pompiers et les services de secours
+Steuerbefreiungen bei Feuerwehr und Hilfsdiensten
+Tax exemptions for the fire and emergency services
+
+Protocol over de voorrechten en immuniteiten van Eurocontrol
+Protocole sur les privilèges et immunités d’Eurocontrol
+Protokoll über die Vorrechte und Immunitäten von Eurocontrol
+Protocol on the privileges and immunities of Eurocontrol
+
+Europese regels voor consumentenkrediet
+Règles européennes sur le crédit à la consommation
+Europäische Regeln für Verbraucherkredite
+European rules on consumer credit
+
+Consumentenbescherming bij financiële diensten op afstand
+Protection des consommateurs pour les services financiers à distance
+Verbraucherschutz bei Finanzdienstleistungen im Fernabsatz
+Consumer protection for distance financial services
+
+Oprichting van een financieel parket
+Création d’un parquet financier
+Schaffung einer Finanzstaatsanwaltschaft
+Creation of a financial prosecutor’s office
+
+Sterkere rechten voor consumenten op de energiemarkt
+Des droits renforcés pour les consommateurs sur le marché de l’énergie
+Stärkere Rechte für Verbraucher auf dem Energiemarkt
+Stronger rights for consumers on the energy market
+
+Beperking van gelijkgestelde periodes in het werknemerspensioen
+Limitation des périodes assimilées dans la pension des salariés
+Begrenzung gleichgestellter Zeiten in der Arbeitnehmerrente
+Limit on credited periods in employees’ pensions
+
+Personeel en organisatie van justitie (hefboomplan I)
+Personnel et organisation de la justice (plan d’impulsion I)
+Personal und Organisation der Justiz (Impulsplan I)
+Staff and organisation of the justice system (leverage plan I)
+
+Betere informatie over de duurzaamheid van producten
+Meilleure information sur la durabilité des produits
+Bessere Informationen über die Nachhaltigkeit von Produkten
+Better information on the sustainability of products
+
+Dienst voor gekwalificeerde elektronische handtekeningen
+Service de signatures électroniques qualifiées
+Dienst für qualifizierte elektronische Signaturen
+Service for qualified electronic signatures
+
+Europese regels voor slimme vervoerssystemen
+Règles européennes sur les systèmes de transport intelligents
+Europäische Regeln für intelligente Verkehrssysteme
+European rules on intelligent transport systems
+
+Verwerking van persoonsgegevens door het geneesmiddelenagentschap
+Traitement de données personnelles par l’agence des médicaments
+Verarbeitung personenbezogener Daten durch die Arzneimittelagentur
+Processing of personal data by the medicines agency
+
+Federale diensten ook bereikbaar zonder internet
+Services fédéraux accessibles aussi sans internet
+Föderale Dienste auch ohne Internet erreichbar
+Federal services also accessible without internet
+
+Ruimere openingsuren en geen verplichte rustdag voor winkels
+Heures d’ouverture élargies et plus de jour de repos obligatoire pour les magasins
+Längere Öffnungszeiten und kein verpflichtender Ruhetag für Geschäfte
+Longer opening hours and no compulsory closing day for shops
+
+Woonstbetreding om mensen zonder verblijfsrecht op te halen
+Visite domiciliaire pour aller chercher des personnes sans droit de séjour
+Betreten der Wohnung, um Menschen ohne Aufenthaltsrecht abzuholen
+Entering homes to collect people without a right of residence
+
+Kleine taksen en formaliteiten schrappen (Lagere kosten II)
+Suppression de petites taxes et formalités (Réduction des coûts II)
+Kleine Abgaben und Formalitäten streichen (Kostensenkung II)
+Scrapping small taxes and formalities (Cost reduction II)
+
+Duurzaamheidsverslag voor minder bedrijven verplicht
+Rapport de durabilité obligatoire pour moins d’entreprises
+Nachhaltigkeitsbericht für weniger Unternehmen verpflichtend
+Sustainability report compulsory for fewer companies
+
+Strafbaarstelling van inbreuken op Europese sancties
+Sanctions pénales en cas de violation des sanctions européennes
+Strafbarkeit von Verstößen gegen EU-Sanktionen
+Criminal penalties for breaches of EU sanctions
+
+Looptijd en opzegging van cao’s bij de spoorwegen
+Durée et dénonciation des conventions collectives aux chemins de fer
+Laufzeit und Kündigung von Tarifverträgen bei der Eisenbahn
+Duration and termination of collective agreements at the railways
+
+Herziening van nucleaire voorzieningen kunnen schorsen
+Permettre de suspendre la révision des provisions nucléaires
+Überprüfung der nuklearen Rückstellungen aussetzen können
+Allowing the review of nuclear provisions to be suspended
+
+Veiligheidsverificaties in de scheepvaart
+Vérifications de sécurité dans la navigation
+Sicherheitsüberprüfungen in der Schifffahrt
+Security checks in shipping
+
+Modernisering van de Orde van architecten
+Modernisation de l’Ordre des architectes
+Modernisierung der Architektenkammer
+Modernisation of the Order of Architects
+
+Hogere bijdrage voor het aanvullend pensioen van zelfstandigen
+Cotisation plus élevée pour la pension complémentaire des indépendants
+Höherer Beitrag für die Zusatzrente von Selbstständigen
+Higher contribution to the supplementary pension of the self-employed
+
+Maatregelen tegen overbevolking in de gevangenissen
+Mesures contre la surpopulation dans les prisons
+Maßnahmen gegen die Überbelegung der Gefängnisse
+Measures against prison overcrowding
+
+Europees protocol over lokale inspraak
+Protocole européen sur la participation locale
+Europäisches Protokoll über lokale Mitsprache
+European protocol on local participation
+
+Diverse bepalingen over gezondheid (I)
+Dispositions diverses en matière de santé (I)
+Verschiedene Bestimmungen im Bereich Gesundheit (I)
+Miscellaneous provisions on health (I)
+
+Taalgebruik bij de Dienst voor geneeskundige evaluatie en controle
+Emploi des langues au Service d’évaluation et de contrôle médicaux
+Sprachgebrauch beim Dienst für medizinische Evaluation und Kontrolle
+Use of languages at the Medical Evaluation and Inspection Service
+
+Europese regels voor beleggingsfondsen
+Règles européennes sur les fonds d’investissement
+Europäische Regeln für Investmentfonds
+European rules on investment funds
+
+Verwerking van persoonsgegevens door de Dienst Vreemdelingenzaken
+Traitement de données personnelles par l’Office des étrangers
+Verarbeitung personenbezogener Daten durch das Ausländeramt
+Processing of personal data by the Immigration Office
+
+Verdrag over de erkenning van diploma’s hoger onderwijs
+Convention sur la reconnaissance des diplômes de l’enseignement supérieur
+Übereinkommen über die Anerkennung von Hochschulabschlüssen
+Convention on the recognition of higher education qualifications
+
+Akkoord met Benin over Belgische militairen op missie
+Accord avec le Bénin sur les militaires belges en mission
+Abkommen mit Benin über belgische Militärangehörige im Einsatz
+Agreement with Benin on Belgian military personnel on mission
+
+Wijziging van het verdrag over kleine walvisachtigen
+Modification de l’accord sur les petits cétacés
+Änderung des Abkommens über Kleinwale
+Amendment to the agreement on small cetaceans
+
+Voogdij over niet-begeleide minderjarige vreemdelingen
+Tutelle des mineurs étrangers non accompagnés
+Vormundschaft für unbegleitete ausländische Minderjährige
+Guardianship of unaccompanied foreign minors
+
+Diverse bepalingen over gezondheid
+Dispositions diverses en matière de santé
+Verschiedene Bestimmungen im Bereich Gesundheit
+Miscellaneous provisions on health
+
+Verblijfsregels voor hooggekwalificeerde werknemers
+Règles de séjour pour les travailleurs hautement qualifiés
+Aufenthaltsregeln für hoch qualifizierte Arbeitskräfte
+Residence rules for highly qualified workers
+
+Videoconferentie in gerechtelijke procedures
+Vidéoconférence dans les procédures judiciaires
+Videokonferenz in Gerichtsverfahren
+Videoconferencing in court proceedings
+
+Akkoord met DR Congo over Belgische militairen ter plaatse
+Accord avec la RD Congo sur les militaires belges sur place
+Abkommen mit der DR Kongo über belgische Militärangehörige vor Ort
+Agreement with DR Congo on Belgian military personnel in the country
+
+Informatie-uitwisseling tussen Europese politiediensten
+Échange d’informations entre services de police européens
+Informationsaustausch zwischen europäischen Polizeibehörden
+Exchange of information between European police services
+
+Taken van ondernemingsloketten naar sociale verzekeringsfondsen
+Missions des guichets d’entreprises transférées aux caisses d’assurances sociales
+Aufgaben der Unternehmensschalter gehen an die Sozialversicherungskassen
+Tasks of business counters moved to social insurance funds
+
+Terugnameakkoord met Suriname over onregelmatig verblijf
+Accord de réadmission avec le Suriname sur le séjour irrégulier
+Rückübernahmeabkommen mit Suriname bei irregulärem Aufenthalt
+Readmission agreement with Suriname on irregular stay
+
+Terugnameakkoord met Mongolië over onregelmatig verblijf
+Accord de réadmission avec la Mongolie sur le séjour irrégulier
+Rückübernahmeabkommen mit der Mongolei bei irregulärem Aufenthalt
+Readmission agreement with Mongolia on irregular stay
+
+Terugnameakkoord met Kirgizië over onregelmatig verblijf
+Accord de réadmission avec le Kirghizistan sur le séjour irrégulier
+Rückübernahmeabkommen mit Kirgisistan bei irregulärem Aufenthalt
+Readmission agreement with Kyrgyzstan on irregular stay
+
+Terugnameakkoord met Belize over onregelmatig verblijf
+Accord de réadmission avec le Belize sur le séjour irrégulier
+Rückübernahmeabkommen mit Belize bei irregulärem Aufenthalt
+Readmission agreement with Belize on irregular stay
+
+Kaderovereenkomst tussen de EU en Chili
+Accord-cadre entre l’UE et le Chili
+Rahmenabkommen zwischen der EU und Chile
+Framework agreement between the EU and Chile
+
+Meer kansen bij militaire taalexamens
+Davantage de tentatives aux examens linguistiques militaires
+Mehr Versuche bei militärischen Sprachprüfungen
+More attempts at military language exams
+
+Militaire loopbaan voor leden van de koninklijke familie
+Carrière militaire des membres de la famille royale
+Militärische Laufbahn für Mitglieder der Königsfamilie
+Military career for members of the royal family
+
+Genderevenwicht aan de top van beurs- en overheidsbedrijven
+Équilibre femmes-hommes à la tête des entreprises cotées et publiques
+Geschlechtergleichgewicht an der Spitze börsennotierter und öffentlicher Unternehmen
+Gender balance at the top of listed and public companies
+
+Investeringsbescherming tussen de EU en Vietnam
+Protection des investissements entre l’UE et le Vietnam
+Investitionsschutz zwischen der EU und Vietnam
+Investment protection between the EU and Vietnam
+
+Investeringsbescherming tussen de EU en Singapore
+Protection des investissements entre l’UE et Singapour
+Investitionsschutz zwischen der EU und Singapur
+Investment protection between the EU and Singapore
+
+Partnerschap tussen de EU en Thailand
+Partenariat entre l’UE et la Thaïlande
+Partnerschaft zwischen der EU und Thailand
+Partnership between the EU and Thailand
+
+Partnerschap tussen de EU en Maleisië
+Partenariat entre l’UE et la Malaisie
+Partnerschaft zwischen der EU und Malaysia
+Partnership between the EU and Malaysia
+
+Diverse financiële bepalingen
+Dispositions financières diverses
+Verschiedene Finanzbestimmungen
+Miscellaneous financial provisions
+
+Lagere accijnzen op elektriciteit (energienorm)
+Accises réduites sur l’électricité (norme énergétique)
+Niedrigere Verbrauchsteuern auf Strom (Energienorm)
+Lower excise duties on electricity (energy norm)
+
+Btw-regels voor het digitale tijdperk
+Règles de TVA pour l’ère numérique
+Mehrwertsteuerregeln für das digitale Zeitalter
+VAT rules for the digital age
+
+Gegevensuitwisseling over de minimumbelasting voor multinationals
+Échange de données sur l’impôt minimum des multinationales
+Datenaustausch über die Mindeststeuer für multinationale Unternehmen
+Exchange of data on the minimum tax for multinationals
+
+Begeleidingstraject voor wie een leefloon krijgt
+Parcours d’accompagnement pour les bénéficiaires du revenu d’intégration
+Begleitprogramm für Menschen mit Eingliederungseinkommen
+Support pathway for people on integration income
+
+Douane: regels over geweldgebruik en vervolging
+Douane : règles sur l’usage de la force et les poursuites
+Zoll: Regeln zu Gewaltanwendung und Strafverfolgung
+Customs: rules on the use of force and prosecution
+
+Algemene rekening van de federale overheid voor 2025
+Compte général de l’État fédéral pour 2025
+Allgemeine Rechnung des Föderalstaates für 2025
+General accounts of the federal state for 2025
+
+Tweede aanpassing van de uitgavenbegroting 2026
+Deuxième ajustement du budget des dépenses 2026
+Zweite Anpassung des Ausgabenhaushalts 2026
+Second adjustment of the 2026 expenditure budget
+
+Akkoord met Algerije over verkeer en terugname van personen
+Accord avec l’Algérie sur la circulation et la réadmission des personnes
+Abkommen mit Algerien über Personenverkehr und Rückübernahme
+Agreement with Algeria on the movement and readmission of persons
+
+Reparatie van goederen aanmoedigen
+Encourager la réparation des biens
+Reparatur von Waren fördern
+Encouraging the repair of goods
+
+Bemiddeling bij geschillen in de bouwsector
+Médiation pour les litiges dans le secteur de la construction
+Vermittlung bei Streitigkeiten im Bausektor
+Mediation of disputes in the construction sector
+
+Diverse bepalingen over de politiediensten
+Dispositions diverses sur les services de police
+Verschiedene Bestimmungen über die Polizeidienste
+Miscellaneous provisions on the police services
+
+Akkoord met Algerije over visumvrijstelling voor diplomatieke paspoorten
+Accord avec l’Algérie sur l’exemption de visa pour les passeports diplomatiques
+Abkommen mit Algerien über Visumfreiheit für Diplomatenpässe
+Agreement with Algeria on visa exemption for diplomatic passports
+
+Onwaardigheid om te erven
+Indignité successorale
+Erbunwürdigkeit
+Unworthiness to inherit
+
+Meer opvraagbaar kapitaal voor de Afrikaanse Ontwikkelingsbank
+Plus de capital appelable pour la Banque africaine de développement
+Mehr abrufbares Kapital für die Afrikanische Entwicklungsbank
+More callable capital for the African Development Bank
+
+Contactpunten voor elektronisch bewijsmateriaal
+Points de contact pour les preuves électroniques
+Kontaktstellen für elektronische Beweismittel
+Contact points for electronic evidence
+
+Begrotingsregels voor gemeenschappen en gewesten
+Règles budgétaires pour les Communautés et les Régions
+Haushaltsregeln für Gemeinschaften und Regionen
+Budget rules for the Communities and Regions
+
+Wijziging van de federale begrotingsregels
+Modification des règles budgétaires fédérales
+Änderung der föderalen Haushaltsregeln
+Changes to the federal budget rules
+
+Verplichte bijdragen aan het fonds voor dierengezondheid
+Cotisations obligatoires au fonds pour la santé animale
+Pflichtbeiträge zum Fonds für Tiergesundheit
+Compulsory contributions to the animal health fund
+
+Nucleaire repartitiebijdrage voor 2025
+Contribution de répartition nucléaire pour 2025
+Nuklearer Repartitionsbeitrag für 2025
+Nuclear repartition contribution for 2025
+
+Diverse bepalingen over consumentenbescherming
+Dispositions diverses en matière de protection des consommateurs
+Verschiedene Bestimmungen zum Verbraucherschutz
+Miscellaneous provisions on consumer protection
+
+Aansprakelijkheid voor gebrekkige producten
+Responsabilité du fait des produits défectueux
+Haftung für fehlerhafte Produkte
+Liability for defective products
+
+Nieuwe regels voor overheidsopdrachten
+Nouvelles règles sur les marchés publics
+Neue Regeln für öffentliche Aufträge
+New rules on public procurement
+
+Versterkt terug-naar-werkbeleid bij arbeidsongeschiktheid (II)
+Politique renforcée de retour au travail en cas d’incapacité de travail (II)
+Verstärkte Rückkehr in die Arbeit bei Arbeitsunfähigkeit (II)
+Stronger return-to-work policy for incapacity for work (II)
+
+Bijdragen aan de Kansspelcommissie voor 2026
+Contributions à la Commission des jeux de hasard pour 2026
+Beiträge zur Glücksspielkommission für 2026
+Contributions to the Gaming Commission for 2026
+
+Wijziging van de wet over Belnet
+Modification de la loi sur Belnet
+Änderung des Gesetzes über Belnet
+Amendment of the law on Belnet
+
+Dentergem naar het gerechtelijk kanton Waregem
+Dentergem rattachée au canton judiciaire de Waregem
+Dentergem wechselt zum Gerichtskanton Waregem
+Dentergem to join the judicial canton of Waregem
+
+Begeleiding en behandeling van plegers en verdachten van seksuele misdrijven
+Accompagnement et traitement des auteurs et suspects d’infractions sexuelles
+Begleitung und Behandlung von Tätern und Verdächtigen bei Sexualstraftaten
+Support and treatment of perpetrators and suspects of sexual offences
+
+Geografische aanduidingen voor ambachtelijke en industriële producten
+Indications géographiques pour les produits artisanaux et industriels
+Geografische Angaben für handwerkliche und industrielle Produkte
+Geographical indications for craft and industrial products
+
+Elektronische btw-rapportering vervangt de jaarlijkse klantenlijst
+La déclaration électronique de TVA remplace le listing clients annuel
+Elektronische Mehrwertsteuermeldung ersetzt die jährliche Kundenliste
+Electronic VAT reporting replaces the annual customer list
+
+Versterkte solidariteitsbijdrage van bedrijven bij ziekte
+Cotisation de solidarité renforcée des entreprises en cas de maladie
+Höherer Solidaritätsbeitrag der Unternehmen bei Krankheit
+Stronger solidarity contribution from companies in case of illness
+
+Legercontingent voor 2027
+Contingent de l’armée pour 2027
+Armeekontingent für 2027
+Army contingent for 2027
+
+Diverse bepalingen over economie
+Dispositions diverses en matière d’économie
+Verschiedene Bestimmungen im Bereich Wirtschaft
+Miscellaneous provisions on the economy
+
+Verdrag van vriendschap en samenwerking in Zuidoost-Azië
+Traité d’amitié et de coopération en Asie du Sud-Est
+Vertrag über Freundschaft und Zusammenarbeit in Südostasien
+Treaty of Amity and Cooperation in Southeast Asia
+
+Protocollen over de burgerluchtvaart
+Protocoles sur l’aviation civile
+Protokolle über die Zivilluftfahrt
+Protocols on civil aviation
+
+Griffiers van de Raad voor Vreemdelingenbetwistingen
+Greffiers du Conseil du contentieux des étrangers
+Greffiers des Rates für Ausländerstreitsachen
+Registrars of the Council for Alien Law Litigation
+
+Slimme camera’s tegen gsm-gebruik achter het stuur
+Caméras intelligentes contre l’usage du GSM au volant
+Intelligente Kameras gegen Handynutzung am Steuer
+Smart cameras against phone use at the wheel
+
+Wijziging van de wet op de Gegevensbeschermingsautoriteit
+Modification de la loi sur l’Autorité de protection des données
+Änderung des Gesetzes über die Datenschutzbehörde
+Amendment of the law on the Data Protection Authority
+
+Hervorming van de Orde van architecten
+Réforme de l’Ordre des architectes
+Reform der Architektenkammer
+Reform of the Order of Architects
+
+Vertegenwoordiging van gemeenten in grote politiezones
+Représentation des communes dans les grandes zones de police
+Vertretung der Gemeinden in großen Polizeizonen
+Representation of municipalities in large police zones
+
+Verlofrechten van pleegouders en pleegkinderen gelijktrekken
+Aligner les droits aux congés des parents d’accueil et des enfants placés
+Urlaubsrechte von Pflegeeltern und Pflegekindern angleichen
+Equal leave rights for foster parents and foster children
+
+Afwikkeling van banken in moeilijkheden
+Résolution des banques en difficulté
+Abwicklung von Banken in Schwierigkeiten
+Resolution of failing banks
+
+Aanpassing van wetten over de afwikkeling van banken
+Adaptation des lois sur la résolution des banques
+Anpassung von Gesetzen zur Bankenabwicklung
+Changes to the laws on bank resolution
+
+Minimumbewaking van kritieke infrastructuur bij stakingen
+Surveillance minimale des infrastructures critiques en cas de grève
+Mindestbewachung kritischer Infrastruktur bei Streiks
+Minimum guarding of critical infrastructure during strikes
+
+Maatschappelijke functie voor vuilnisophalers, vertalers en tolken
+Fonction sociétale pour les éboueurs, traducteurs et interprètes
+Gesellschaftliche Funktion für Müllwerker, Übersetzer und Dolmetscher
+Societal role recognised for refuse collectors, translators and interpreters
+
+Directie Fiscale Onderzoeken tegen zware fiscale fraude
+Direction des enquêtes fiscales contre la fraude fiscale grave
+Direktion für Steuerermittlungen gegen schweren Steuerbetrug
+Tax Investigations Directorate to tackle serious tax fraud
+
+Pleegouder- en adoptieverlof ook deeltijds
+Congé parental d’accueil et congé d’adoption aussi à temps partiel
+Pflegeeltern- und Adoptionsurlaub auch in Teilzeit
+Foster parent and adoption leave also part-time
+
+Europese normen voor de opvang van asielzoekers
+Normes européennes pour l’accueil des demandeurs d’asile
+Europäische Normen für die Aufnahme von Asylsuchenden
+European standards for the reception of asylum seekers
+
+Station- en treinverbod als bijkomende straf
+Interdiction de gare et de train comme peine accessoire
+Bahnhofs- und Zugverbot als Nebenstrafe
+Station and train ban as an additional penalty
+
+Werknemersstatuut voor au pairs
+Statut de salarié pour les personnes au pair
+Arbeitnehmerstatus für Au-pairs
+Employee status for au pairs
+
+Bedrag van het overbruggingsrecht voor zelfstandigen
+Montant du droit passerelle pour les indépendants
+Höhe des Überbrückungsrechts für Selbstständige
+Amount of the bridging right for the self-employed
+
+Samenstelling van het bestuur van het RSVZ
+Composition du conseil d’administration de l’INASTI
+Zusammensetzung des Verwaltungsrats des LISVS
+Composition of the board of the RSVZ (social insurance for the self-employed)
+
+Plafond op het commissieloon van taxiplatformen
+Plafond pour la commission des plateformes de taxi
+Obergrenze für die Provision von Taxiplattformen
+Cap on the commission charged by taxi platforms
+
+Statuut en pensionering van militairen
+Statut et mise à la pension des militaires
+Statut und Pensionierung von Militärangehörigen
+Status and retirement of military personnel
+
+Financiewet voor het begrotingsjaar 2027
+Loi de finances pour l’année budgétaire 2027
+Finanzgesetz für das Haushaltsjahr 2027
+Finance act for the 2027 budget year
+
+Vergoed statuut voor mantelzorgers
+Statut rémunéré pour les aidants proches
+Vergütetes Statut für pflegende Angehörige
+Paid status for informal carers
+
+Diverse fiscale bepalingen
+Dispositions fiscales diverses
+Verschiedene Steuerbestimmungen
+Miscellaneous tax provisions
+
+Stoorzenders tegen kwaadwillige drones
+Brouilleurs contre les drones malveillants
+Störsender gegen böswillige Drohnen
+Jammers against malicious drones
+
+Geen vrijstelling voor woon-werkverkeer bij een bedrijfswagen
+Pas d’exonération pour les trajets domicile-travail avec une voiture de société
+Keine Steuerbefreiung für den Arbeitsweg bei einem Firmenwagen
+No commuting exemption with a company car
+
+Beelden van verkeersslachtoffers maken of verspreiden strafbaar
+Punir la prise ou la diffusion d’images de victimes de la route
+Aufnahme oder Verbreitung von Bildern von Verkehrsopfern strafbar
+Making it a crime to take or share images of road accident victims
+
+Consulair Wetboek en Europees noodreisdocument
+Code consulaire et titre de voyage provisoire européen
+Konsulargesetzbuch und EU-Rückkehrausweis
+Consular Code and EU emergency travel document
+
+Duidelijkere regels voor lootboxes in videogames
+Règles plus claires pour les lootboxes dans les jeux vidéo
+Klarere Regeln für Lootboxen in Videospielen
+Clearer rules for loot boxes in video games
+
+Diverse bepalingen over verzekeringen
+Dispositions diverses sur les assurances
+Verschiedene Bestimmungen über Versicherungen
+Miscellaneous provisions on insurance
+
+Hergebruik van een octrooiaanvraag
+Réutilisation d’une demande de brevet
+Wiederverwendung einer Patentanmeldung
+Reuse of a patent application
+
+Verzekeringsinkomsten van de ziekteverzekering
+Ressources de l’assurance maladie
+Einnahmen der Krankenversicherung
+Revenue of the health insurance system
+
+Oprichting van een Nationale Garde
+Création d’une Garde nationale
+Schaffung einer Nationalgarde
+Creation of a National Guard
+
+Eenmalige heffing op overwinsten van olie- en gasbedrijven
+Contribution unique sur les surprofits des entreprises pétrolières et gazières
+Einmalige Abgabe auf Übergewinne von Öl- und Gasunternehmen
+One-off levy on windfall profits of oil and gas companies
+
+Zonnebanken: reclameverbod en op termijn een volledig verbod
+Bancs solaires : interdiction de la publicité et, à terme, interdiction totale
+Sonnenbänke: Werbeverbot und später ein vollständiges Verbot
+Sunbeds: advertising ban and, in time, a full ban
+
+Uitvoering van de Europese Listing Act
+Mise en œuvre du Listing Act européen
+Umsetzung des europäischen Listing Act
+Implementation of the EU Listing Act
+
+Meer keuze bij moederschapsrust, ook na vroeggeboorte
+Plus de choix pour le repos de maternité, aussi après une naissance prématurée
+Mehr Wahlmöglichkeiten beim Mutterschutz, auch nach einer Frühgeburt
+More choice in maternity leave, also after a premature birth
+
+Compensatiekrediet voor militairen
+Crédit de compensation pour les militaires
+Ausgleichsguthaben für Militärangehörige
+Compensation credit for military personnel
+
+Wijziging van de wet op de private opsporing
+Modification de la loi sur la recherche privée
+Änderung des Gesetzes über private Ermittlungen
+Amendment of the law on private investigation
+
+Belasting van niet-inwoners en subsidie voor gezinsopvang
+Impôt des non-résidents et subvention pour l’accueil familial
+Steuer der Gebietsfremden und Zuschuss für Kinderbetreuung in Familien
+Tax on non-residents and subsidy for home-based childcare
+
+Strengere controle en leeftijdsgrens bij gokken
+Contrôle plus strict et limite d’âge pour les jeux de hasard
+Strengere Kontrolle und Altersgrenze bei Glücksspielen
+Stricter checks and age limit for gambling
+
+Behoud van uitkering voor mantelzorgers
+Maintien des allocations pour les aidants proches
+Weiterzahlung der Leistung für pflegende Angehörige
+Keeping benefits for informal carers
+
+Langere overgangsperiode voor mantelzorgers
+Période transitoire plus longue pour les aidants proches
+Längere Übergangszeit für pflegende Angehörige
+Longer transition period for informal carers
+
+Aanpassing van de taks tot vergoeding der successierechten
+Adaptation de la taxe compensatoire des droits de succession
+Anpassung der Steuer zum Ausgleich der Erbschaftssteuer
+Adjustment of the tax in lieu of inheritance duties
+
+Elektrificatie van de landbouw aanmoedigen
+Encourager l’électrification de l’agriculture
+Elektrifizierung der Landwirtschaft fördern
+Encouraging the electrification of farming
+
+Bescherming van klokkenluiders bij justitie
+Protection des lanceurs d’alerte au sein de la justice
+Schutz von Hinweisgebern in der Justiz
+Protection of whistleblowers in the justice system
+
+Tweede pensioenpijler voor statutaire ambtenaren
+Deuxième pilier de pension pour les fonctionnaires statutaires
+Zweite Rentensäule für statutarische Beamte
+Second pension pillar for statutory civil servants
+
+Compensatie voor OCMW’s na de beperking van de werkloosheidsuitkeringen
+Compensation pour les CPAS après la limitation des allocations de chômage
+Ausgleich für die ÖSHZ nach der Begrenzung des Arbeitslosengeldes
+Compensation for public welfare centres after the limit on unemployment benefits
+
+Overheidssteun terugbetalen bij collectief ontslag zonder economische of technische reden
+Rembourser les aides publiques en cas de licenciement collectif sans motif économique ou technique
+Rückzahlung staatlicher Hilfen bei Massenentlassung ohne wirtschaftlichen oder technischen Grund
+Repaying state aid after collective dismissal without an economic or technical reason
+
+Bijzondere erkenning voor een wapenexpo
+Agrément spécial pour une exposition d’armes
+Besondere Zulassung für eine Waffenausstellung
+Special licence for an arms exhibition
+
+Wijziging van de wet op de gemeentelijke administratieve sancties
+Modification de la loi sur les sanctions administratives communales
+Änderung des Gesetzes über kommunale Verwaltungssanktionen
+Amendment of the law on municipal administrative sanctions
+
+Hoger registratierecht om Belg te worden
+Droit d’enregistrement plus élevé pour devenir belge
+Höhere Registrierungsgebühr für die belgische Staatsangehörigkeit
+Higher registration fee to become Belgian
+
+Belasting in de woonstaat meetellen bij beslag op pensioen
+Tenir compte de l’impôt dans l’État de résidence lors d’une saisie sur pension
+Steuer im Wohnsitzstaat bei Pfändung der Rente berücksichtigen
+Counting tax in the country of residence when a pension is seized
+
+Zelfde familieverlof voor feitelijk samenwonenden
+Mêmes congés familiaux pour les cohabitants de fait
+Gleicher Familienurlaub für faktisch Zusammenwohnende
+Same family leave for de facto cohabitants
+
+Recht op vergissing bij pensioenen
+Droit à l’erreur en matière de pensions
+Recht auf Irrtum bei Renten
+Right to make a mistake with pensions
+
+Meldplicht in uitzonderlijke gevallen en gedeelde geheimhouding
+Obligation de signalement dans des cas exceptionnels et secret partagé
+Meldepflicht in Ausnahmefällen und geteilte Schweigepflicht
+Duty to report in exceptional cases and shared confidentiality
+
+Langer uitstel en hogere uitkering voor mantelzorgers
+Report plus long et allocation plus élevée pour les aidants proches
+Längerer Aufschub und höhere Leistung für pflegende Angehörige
+Longer deferral and higher benefit for informal carers
+
+Alcoholslot verplicht in bussen en autocars
+Éthylotest antidémarrage obligatoire dans les bus et les autocars
+Alkohol-Wegfahrsperre in Bussen und Reisebussen verpflichtend
+Alcohol interlock compulsory in buses and coaches
+
+Hogere boete voor rijden spijts verval met andermans voertuig
+Amende plus élevée pour conduite malgré une déchéance avec le véhicule d’autrui
+Höhere Geldstrafe für Fahren trotz Fahrverbots mit fremdem Fahrzeug
+Higher fine for driving while disqualified in someone else’s vehicle
+
+Ouderschapsverlof met minder anciënniteit
+Congé parental avec moins d’ancienneté
+Elternurlaub mit kürzerer Betriebszugehörigkeit
+Parental leave with less seniority
+
+Inburgeringsexamen voor bedienaars van erediensten
+Examen d’intégration pour les ministres des cultes
+Integrationsprüfung für Geistliche
+Integration exam for ministers of religion
+
+Voorwaarden om gehoord te worden over een verzoekschrift
+Conditions pour être entendu au sujet d’une pétition
+Voraussetzungen für eine Anhörung zu einer Petition
+Conditions for being heard about a petition
+
+Werking van de justitiehuizen en het elektronisch toezicht
+Fonctionnement des maisons de justice et de la surveillance électronique
+Arbeitsweise der Justizhäuser und der elektronischen Überwachung
+Operation of the houses of justice and electronic monitoring
+
+Algemene rekening van de Vlaamse Gemeenschap voor 2023
+Compte général de la Communauté flamande pour 2023
+Allgemeine Rechnung der Flämischen Gemeinschaft für 2023
+General accounts of the Flemish Community for 2023
+
+Verplichte gemeenschapsdienst voor langdurig werklozen
+Service à la communauté obligatoire pour les chômeurs de longue durée
+Verpflichtender Gemeinschaftsdienst für Langzeitarbeitslose
+Compulsory community service for the long-term unemployed
+
+Meldingsplicht voor bouwwerken in verkavelingen
+Obligation de déclaration pour les constructions dans les lotissements
+Meldepflicht für Bauarbeiten in Parzellierungen
+Notification duty for construction works in housing subdivisions
+
+Erfbelasting tussen partners afschaffen
+Supprimer les droits de succession entre partenaires
+Erbschaftssteuer zwischen Partnern abschaffen
+Abolishing inheritance tax between partners
+
+Programmadecreet bij de begroting 2025
+Décret-programme lié au budget 2025
+Programmdekret zum Haushalt 2025
+Programme decree for the 2025 budget
+
+Middelenbegroting 2025
+Budget des Voies et Moyens 2025
+Einnahmenhaushalt 2025
+Revenue budget 2025
+
+Uitgavenbegroting 2025
+Budget des dépenses 2025
+Ausgabenhaushalt 2025
+Expenditure budget 2025
+
+Aanpassing van de middelenbegroting 2024
+Ajustement du budget des Voies et Moyens 2024
+Anpassung des Einnahmenhaushalts 2024
+Adjustment of the 2024 revenue budget
+
+Aanpassing van de uitgavenbegroting 2024
+Ajustement du budget des dépenses 2024
+Anpassung des Ausgabenhaushalts 2024
+Adjustment of the 2024 expenditure budget
+
+Interactief afstandsonderwijs in het deeltijds kunstonderwijs
+Enseignement interactif à distance dans l’enseignement artistique à temps partiel
+Interaktiver Fernunterricht im Teilzeit-Kunstunterricht
+Interactive distance learning in part-time arts education
+
+Premie voor zero-emissievoertuigen stopgezet
+Fin de la prime pour les véhicules zéro émission
+Prämie für emissionsfreie Fahrzeuge eingestellt
+Subsidy for zero-emission vehicles ended
+
+Subsidies voor nieuwe publieke zwembaden
+Subventions pour de nouvelles piscines publiques
+Zuschüsse für neue öffentliche Schwimmbäder
+Subsidies for new public swimming pools
+
+Kleinere raad van bestuur bij de VDAB
+Conseil d’administration plus petit au VDAB
+Kleinerer Verwaltungsrat beim VDAB
+Smaller board of directors at the VDAB
+
+Verbeterende akte na een arrest over de verkiezingsuitslag
+Acte rectificatif après un arrêt sur le résultat des élections
+Berichtigungsurkunde nach einem Urteil über das Wahlergebnis
+Corrective deed after a ruling on the election result
+
+Nieuwe mestregels voor een betere waterkwaliteit
+Nouvelles règles sur les engrais pour une meilleure qualité de l’eau
+Neue Düngeregeln für eine bessere Wasserqualität
+New manure rules for better water quality
+
+Inschrijvingsrecht in het buitengewoon onderwijs
+Droit d’inscription dans l’enseignement spécialisé
+Einschreibungsrecht im Förderunterricht
+Right to enrol in special education
+
+Uitstoot van voertuigen op de weg meten
+Mesurer les émissions des véhicules sur la route
+Abgase von Fahrzeugen auf der Straße messen
+Measuring vehicle emissions on the road
+
+Aanvraag van een persoonsvolgend budget en gegevensverwerking
+Demande d’un budget personnalisé et traitement des données
+Antrag auf ein persönliches Budget und Datenverarbeitung
+Applying for a personal budget and data processing
+
+Vlaamse Nutsregulator: aangepaste startdatums
+Régulateur flamand des services d’utilité publique : dates de début adaptées
+Flämische Regulierungsbehörde für Versorgungsnetze: angepasste Starttermine
+Flemish Utilities Regulator: adjusted start dates
+
+Voorrangsregels in de kinderopvang rechtgezet
+Rectification des règles de priorité dans l’accueil d’enfants
+Vorrangregeln in der Kinderbetreuung berichtigt
+Priority rules in childcare corrected
+
+Erfbelasting in rechte lijn en voor kinderloze alleenstaanden
+Droits de succession en ligne directe et pour les personnes seules sans enfant
+Erbschaftssteuer in gerader Linie und für kinderlose Alleinstehende
+Inheritance tax in the direct line and for single people without children
+
+Eigen eindtermen voor steinerscholen in de eerste graad secundair
+Objectifs finaux propres aux écoles Steiner au premier degré du secondaire
+Eigene Lernziele für Steinerschulen in der ersten Stufe der Sekundarschule
+Separate attainment targets for Steiner schools in the first stage of secondary education
+
+Milieuregels uit VLAREM II achteraf bevestigd
+Règles environnementales du VLAREM II confirmées a posteriori
+Umweltregeln aus VLAREM II nachträglich bestätigt
+Environmental rules in VLAREM II confirmed afterwards
+
+Vlaams Meldpunt voor Grensoverschrijdend Gedrag
+Point de contact flamand pour les comportements transgressifs
+Flämische Meldestelle für grenzüberschreitendes Verhalten
+Flemish reporting point for transgressive behaviour
+
+Samenwerkingsakkoord over emissiehandel in de luchtvaart
+Accord de coopération sur l’échange de quotas d’émission dans l’aviation
+Zusammenarbeitsabkommen über den Emissionshandel im Luftverkehr
+Cooperation agreement on emissions trading in aviation
+
+Verdeling van de Luxemburgse compensatie voor gemeenten
+Répartition de la compensation luxembourgeoise pour les communes
+Verteilung des Luxemburger Ausgleichs für Gemeinden
+Distribution of the Luxembourg compensation for municipalities
+
+Licenties voor digitale radio
+Licences pour la radio numérique
+Lizenzen für digitales Radio
+Licences for digital radio
+
+Onderwijsdecreet XXXV
+Décret relatif à l’enseignement XXXV
+Unterrichtsdekret XXXV
+Education Decree XXXV
+
+Geen gezinsbijslag voor volwassen kinderen met een leefloon
+Pas d’allocations familiales pour les enfants majeurs avec un revenu d’intégration
+Kein Kindergeld für volljährige Kinder mit Eingliederungseinkommen
+No child benefit for adult children on integration income
+
+EPB-aangifte: termijnen schorsen bij overmacht
+Déclaration PEB : suspension des délais en cas de force majeure
+EPB-Erklärung: Fristen bei höherer Gewalt aussetzen
+EPB declaration: suspending deadlines in case of force majeure
+
+Verwerking van persoonsgegevens door VLAIO
+Traitement de données personnelles par VLAIO
+Verarbeitung personenbezogener Daten durch VLAIO
+Processing of personal data by VLAIO
+
+Digitaal platform voor aanvragen van buitenlandse werknemers
+Plateforme numérique pour les demandes de travailleurs étrangers
+Digitale Plattform für Anträge ausländischer Arbeitskräfte
+Digital platform for foreign worker applications
+
+Geblokkeerde toegangspunten en uitstel van de zonnepanelenplicht
+Points d’accès bloqués et report de l’obligation de panneaux solaires
+Gesperrte Zugangspunkte und Aufschub der Solarpflicht
+Blocked access points and postponement of the solar panel obligation
+
+Digitaal platform voor overlijdensadministratie
+Plateforme numérique pour l’administration des décès
+Digitale Plattform für die Verwaltung von Sterbefällen
+Digital platform for death administration
+
+Vlaamse toetsen meten ook specifieke eindtermen
+Les tests flamands mesurent aussi des objectifs finaux spécifiques
+Flämische Tests messen auch spezifische Lernziele
+Flemish tests also measure specific attainment targets
+
+Maatregelen voor leerlingen en de organisatie van het onderwijs
+Mesures pour les élèves et l’organisation de l’enseignement
+Maßnahmen für Schüler und die Organisation des Unterrichts
+Measures for pupils and the organisation of education
+
+Ketenaansprakelijkheid bij buitenlandse werknemers
+Responsabilité en chaîne pour les travailleurs étrangers
+Kettenhaftung bei ausländischen Arbeitskräften
+Chain liability for foreign workers
+
+Kader voor nieuwe minimumdoelen in het basisonderwijs
+Cadre pour de nouveaux objectifs minimaux dans l’enseignement fondamental
+Rahmen für neue Mindestziele in der Grundschule
+Framework for new minimum goals in primary education
+
+Luchtvaartakkoord met Nederland voor de Nederlandse Antillen
+Accord aérien avec les Pays-Bas pour les Antilles néerlandaises
+Luftverkehrsabkommen mit den Niederlanden für die Niederländischen Antillen
+Air services agreement with the Netherlands for the Netherlands Antilles
+
+Voorwaarden voor zorgwonen in een verplaatsbare constructie
+Conditions pour loger un proche à soigner dans une construction mobile
+Bedingungen für Pflegewohnen in einer mobilen Unterkunft
+Conditions for care living in a movable unit
+
+Algemene rekening van de Vlaamse Gemeenschap voor 2024
+Compte général de la Communauté flamande pour 2024
+Allgemeine Rechnung der Flämischen Gemeinschaft für 2024
+General accounts of the Flemish Community for 2024
+
+Aanpassing van de middelenbegroting 2025
+Ajustement du budget des Voies et Moyens 2025
+Anpassung des Einnahmenhaushalts 2025
+Adjustment of the 2025 revenue budget
+
+Aanpassing van de uitgavenbegroting 2025
+Ajustement du budget des dépenses 2025
+Anpassung des Ausgabenhaushalts 2025
+Adjustment of the 2025 expenditure budget
+
+Programmadecreet bij de aanpassing van de begroting 2025
+Décret-programme lié à l’ajustement du budget 2025
+Programmdekret zur Anpassung des Haushalts 2025
+Programme decree for the adjustment of the 2025 budget
+
+VN-akkoord over biodiversiteit op volle zee
+Accord de l’ONU sur la biodiversité en haute mer
+UN-Abkommen über die Biodiversität auf hoher See
+UN agreement on biodiversity on the high seas
+
+Regels over infectieziekten, vaccinatie en bevolkingsonderzoek
+Règles sur les maladies infectieuses, la vaccination et le dépistage
+Regeln zu Infektionskrankheiten, Impfung und Vorsorgeuntersuchungen
+Rules on infectious diseases, vaccination and screening
+
+Visitatierecht in jeugdinstellingen en detentiecentra
+Droit de visite dans les institutions pour jeunes et les centres de détention
+Besuchsrecht in Jugendeinrichtungen und Haftzentren
+Right to visit youth institutions and detention centres
+
+Schuldnorm voor de Vlaamse overheid
+Norme d’endettement pour l’Autorité flamande
+Schuldennorm für die flämischen Behörden
+Debt standard for the Flemish authorities
+
+Toegang van Vlaams Parlementsleden tot jeugdinstellingen
+Accès des membres du Parlement flamand aux institutions pour jeunes
+Zugang von Mitgliedern des Flämischen Parlaments zu Jugendeinrichtungen
+Access for members of the Flemish Parliament to youth institutions
+
+Recht op vrij briefverkeer voor minderjarigen in jeugdhulp
+Droit à la libre correspondance pour les mineurs dans l’aide à la jeunesse
+Recht auf freien Briefverkehr für Minderjährige in der Jugendhilfe
+Right to free correspondence for minors in youth care
+
+Vaststelling van de minimumdoelen in het basisonderwijs
+Fixation des objectifs minimaux dans l’enseignement fondamental
+Festlegung der Mindestziele in der Grundschule
+Setting the minimum goals in primary education
+
+Investeringen in energie en klimaat bij overheidsgebouwen
+Investissements dans l’énergie et le climat pour les bâtiments publics
+Investitionen in Energie und Klima bei öffentlichen Gebäuden
+Energy and climate investments in public buildings
+
+Geen groeipakket voor volwassen kinderen met een leefloon
+Pas de Groeipakket (allocations familiales) pour les enfants majeurs avec un revenu d’intégration
+Kein Groeipakket (Kindergeld) für volljährige Kinder mit Eingliederungseinkommen
+No Groeipakket (child benefit) for adult children on integration income
+
+Nieuwe regels voor het terugkommoment uitgesteld
+Report des nouvelles règles sur la séance de retour (permis de conduire)
+Neue Regeln für das Rückkehrtreffen (Führerschein) verschoben
+New rules for the follow-up session (driving licence) postponed
+
+Maatregelen tegen het lerarentekort verlengd
+Prolongation des mesures contre la pénurie d’enseignants
+Maßnahmen gegen den Lehrkräftemangel verlängert
+Measures against the teacher shortage extended
+
+Premies voor werkplekleren na de hervorming van het zevende jaar
+Primes pour l’apprentissage sur le lieu de travail après la réforme de la septième année
+Prämien für das Lernen am Arbeitsplatz nach der Reform des siebten Jahres
+Premiums for workplace learning after the reform of the seventh year
+
+Hervorming van het onderwijs in gemeenschapsinstellingen uitgesteld
+Report de la réforme de l’enseignement dans les institutions communautaires
+Reform des Unterrichts in Gemeinschaftseinrichtungen verschoben
+Reform of education in community youth institutions postponed
+
+Tijdelijke projecten tegen het lerarentekort een jaar langer
+Projets temporaires contre la pénurie d’enseignants prolongés d’un an
+Befristete Projekte gegen den Lehrkräftemangel ein Jahr länger
+Temporary projects against the teacher shortage extended by a year
+
+Verdeling van het groeipakket bij kinderen in een instelling
+Répartition du Groeipakket (allocations familiales) pour les enfants en institution
+Verteilung des Groeipakket (Kindergeld) bei Kindern in einer Einrichtung
+Division of the Groeipakket (child benefit) for children in an institution
+
+Geen subsidie meer voor de sanering van leegstaande bedrijfsruimten
+Plus de subvention pour l’assainissement des locaux d’activité désaffectés
+Keine Zuschüsse mehr für die Sanierung leer stehender Betriebsflächen
+No more subsidies for renovating vacant business premises
+
+Begeleiding van gemeenten na een forensische audit
+Accompagnement des communes après un audit forensique
+Begleitung von Gemeinden nach einem forensischen Audit
+Support for municipalities after a forensic audit
+
+Werking van de onderwijsinspectie
+Fonctionnement de l’inspection de l’enseignement
+Arbeitsweise der Schulinspektion
+Operation of the education inspectorate
+
+'Dig once'-principe bij de aanleg van telecomnetwerken
+Principe ‘dig once’ pour la pose de réseaux de télécommunications
+‘Dig once’-Prinzip beim Bau von Telekommunikationsnetzen
+‘Dig once’ principle for laying telecom networks
+
+Gelijke ontslagregels voor statutaire en contractuele ambtenaren
+Mêmes règles de licenciement pour les agents statutaires et contractuels
+Gleiche Kündigungsregeln für statutarische und vertragliche Bedienstete
+Same dismissal rules for statutory and contractual civil servants
+
+Meer tijd voor gemeenten om buitenschoolse opvang te regelen
+Plus de temps pour les communes pour organiser l’accueil extrascolaire
+Mehr Zeit für Gemeinden, um die außerschulische Betreuung zu regeln
+More time for municipalities to organise out-of-school care
+
+Partnerschap van de EU met Afrika, de Caraïben en de Stille Oceaan
+Partenariat de l’UE avec l’Afrique, les Caraïbes et le Pacifique
+Partnerschaft der EU mit Afrika, der Karibik und dem Pazifik
+EU partnership with Africa, the Caribbean and the Pacific
+
+Wijziging van regels over welzijn, volksgezondheid en gezin
+Modification de règles sur le bien-être, la santé publique et la famille
+Änderung von Regeln zu Wohlfahrt, Gesundheit und Familie
+Changes to rules on welfare, public health and family
+
+Bevoegdheid van het Handhavingscollege
+Compétence du Collège de maintien
+Zuständigkeit des Vollzugskollegiums
+Jurisdiction of the Enforcement College
+
+Enkel de zwaarste sancties bij ernstige jeugddelicten
+Uniquement les sanctions les plus lourdes pour les délits graves commis par des mineurs
+Nur die schwersten Sanktionen bei schweren Jugendstraftaten
+Only the heaviest sanctions for serious juvenile offences
+
+Maatregel ‘samen school maken’ in het onderwijs schrappen
+Supprimer la mesure ‘samen school maken’ dans l’enseignement
+Maßnahme ‘samen school maken’ im Unterricht streichen
+Scrapping the ‘samen school maken’ measure in education
+
+MER-screening van projecten van gemeenten en provincies
+Examen des incidences environnementales des projets des communes et provinces
+Umweltverträglichkeits-Vorprüfung von Projekten der Gemeinden und Provinzen
+Environmental impact screening of projects by municipalities and provinces
+
+Persoonsgegevens in de gezondheids- en woonzorg
+Données personnelles dans les soins de santé et les soins résidentiels
+Personenbezogene Daten in Gesundheitsversorgung und Wohnpflege
+Personal data in health care and residential care
+
+Middelenbegroting 2026
+Budget des Voies et Moyens 2026
+Einnahmenhaushalt 2026
+Revenue budget 2026
+
+Uitgavenbegroting 2026
+Budget des dépenses 2026
+Ausgabenhaushalt 2026
+Expenditure budget 2026
+
+Minderjarigen vanaf 16 tijdelijk in een detentiecentrum bij plaatsgebrek
+Mineurs dès 16 ans temporairement en centre de détention faute de place
+Minderjährige ab 16 bei Platzmangel vorübergehend in einem Haftzentrum
+Minors from 16 temporarily in a detention centre when space runs out
+
+Ondergrens schrappen bij subsidies voor sociaal-cultureel werk
+Supprimer le plancher des subventions au travail socioculturel
+Untergrenze bei Zuschüssen für soziokulturelle Arbeit streichen
+Scrapping the floor for subsidies to socio-cultural work
+
+Verdrag over werknemersvertegenwoordigers
+Convention sur les représentants des travailleurs
+Übereinkommen über Arbeitnehmervertreter
+Convention on workers’ representatives
+
+Programmadecreet bij de begroting 2026
+Décret-programme lié au budget 2026
+Programmdekret zum Haushalt 2026
+Programme decree for the 2026 budget
+
+Subsidies voor asbestverwijdering in schoolgebouwen
+Subventions pour le désamiantage des bâtiments scolaires
+Zuschüsse für die Asbestentfernung in Schulgebäuden
+Subsidies for removing asbestos from school buildings
+
+Flexibele aansluitingen op het elektriciteitsnet
+Raccordements flexibles au réseau d’électricité
+Flexible Anschlüsse an das Stromnetz
+Flexible connections to the electricity grid
+
+Belangenconflict vermijden bij vergunningen voor gemeenten en provincies
+Éviter les conflits d’intérêts pour les permis des communes et provinces
+Interessenkonflikte bei Genehmigungen für Gemeinden und Provinzen vermeiden
+Avoiding conflicts of interest in permits for municipalities and provinces
+
+Meer middelen voor onderwijsinternaten
+Plus de moyens pour les internats scolaires
+Mehr Mittel für Schulinternate
+More funding for school boarding facilities
+
+Wijziging van de Codex Dierenwelzijn
+Modification du Code du bien-être animal
+Änderung des Tierschutzkodex
+Amendment of the Animal Welfare Code
+
+Regels voor sponsoring en commerciële communicatie bij de VRT
+Règles sur le parrainage et la communication commerciale à la VRT
+Regeln für Sponsoring und kommerzielle Kommunikation bei der VRT
+Rules on sponsorship and commercial communication at the VRT
+
+Europese regels voor hernieuwbare energie en kritieke grondstoffen
+Règles européennes sur l’énergie renouvelable et les matières premières critiques
+Europäische Regeln für erneuerbare Energie und kritische Rohstoffe
+European rules on renewable energy and critical raw materials
+
+Gemeenschapsinstellingen naar het Agentschap Justitie en Handhaving
+Institutions communautaires transférées à l’Agence de la Justice et du Maintien
+Gemeinschaftseinrichtungen gehen an die Agentur für Justiz und Vollzug
+Community youth institutions moved to the Agency for Justice and Enforcement
+
+Controle, sancties en verweer van werkzoekenden bij de VDAB
+Contrôle, sanctions et défense des demandeurs d’emploi au VDAB
+Kontrolle, Sanktionen und Verteidigung von Arbeitsuchenden beim VDAB
+Checks, sanctions and defence of jobseekers at the VDAB
+
+Taken van de Vlaamse Nutsregulator over water
+Missions du régulateur flamand des services d’utilité publique en matière d’eau
+Aufgaben der Flämischen Regulierungsbehörde für Versorgungsnetze beim Wasser
+Tasks of the Flemish Utilities Regulator regarding water
+
+Vlaamse fiscaliteit, jobbonus en inning van schulden
+Fiscalité flamande, bonus à l’emploi et recouvrement de dettes
+Flämische Steuern, Jobbonus und Eintreibung von Schulden
+Flemish taxation, job bonus and debt collection
+
+Handhaving van de veiligheid bij aardgasdistributie
+Contrôle de la sécurité dans la distribution de gaz naturel
+Durchsetzung der Sicherheit bei der Erdgasverteilung
+Enforcement of safety in natural gas distribution
+
+Akkoord met Wallonië over de mobiliteit van werkzoekenden
+Accord avec la Wallonie sur la mobilité des demandeurs d’emploi
+Abkommen mit der Wallonie über die Mobilität von Arbeitsuchenden
+Agreement with Wallonia on the mobility of jobseekers
+
+Richtwaarden voor bodemkwaliteit
+Valeurs guides pour la qualité du sol
+Richtwerte für die Bodenqualität
+Guide values for soil quality
+
+Nederlands als taal bij de Vlaamse bestuursrechtscolleges
+Le néerlandais comme langue des juridictions administratives flamandes
+Niederländisch als Sprache bei den flämischen Verwaltungsgerichten
+Dutch as the language of the Flemish administrative courts
+
+Diverse regels over energie en klimaat
+Règles diverses en matière d’énergie et de climat
+Verschiedene Regeln zu Energie und Klima
+Miscellaneous rules on energy and climate
+
+Doel van 50.000 extra sociale huurwoningen tegen 2042
+Objectif de 50 000 logements sociaux locatifs supplémentaires d’ici 2042
+Ziel von 50.000 zusätzlichen Sozialmietwohnungen bis 2042
+Target of 50,000 extra social rental homes by 2042
+
+Werking van de Commissie van Toezicht voor jeugdinstellingen
+Fonctionnement de la Commission de surveillance des institutions pour jeunes
+Arbeitsweise der Aufsichtskommission für Jugendeinrichtungen
+Operation of the Supervisory Committee for youth institutions
+
+Nieuwe minimumdoelen in het basisonderwijs uitgesteld
+Report des nouveaux objectifs minimaux dans l’enseignement fondamental
+Neue Mindestziele in der Grundschule verschoben
+New minimum goals in primary education postponed
+
+Persoonsgegevens in werk, competenties en sociale economie
+Données personnelles dans l’emploi, les compétences et l’économie sociale
+Personenbezogene Daten in Arbeit, Kompetenzen und Sozialwirtschaft
+Personal data in work, skills and the social economy
+
+Financiering van zorg over de grenzen van deelstaten
+Financement des soins au-delà des frontières des entités fédérées
+Finanzierung der Pflege über die Grenzen der Gliedstaaten hinweg
+Funding of care across the borders of the federated entities
+
+Hervorming van het Vlaams opleidingsverlof
+Réforme du congé de formation flamand
+Reform des flämischen Bildungsurlaubs
+Reform of Flemish training leave
+
+Ruimere opdracht voor het expertisecentrum ECOOM
+Mission élargie pour le centre d’expertise ECOOM
+Erweiterter Auftrag für das Expertisezentrum ECOOM
+Broader remit for the ECOOM expertise centre
+
+Emissiehandel voor gebouwen en wegvervoer (ETS2)
+Échange de quotas d’émission pour les bâtiments et le transport routier (ETS2)
+Emissionshandel für Gebäude und Straßenverkehr (ETS2)
+Emissions trading for buildings and road transport (ETS2)
+
+Europese regels over energie-efficiëntie
+Règles européennes sur l’efficacité énergétique
+Europäische Regeln zur Energieeffizienz
+European rules on energy efficiency
+
+Akkoord met Frankrijk over waterbeheersing in De Moeren
+Accord avec la France sur la maîtrise des eaux dans les Moëres
+Abkommen mit Frankreich über die Wasserregulierung in De Moeren
+Agreement with France on water management in De Moeren
+
+CO₂-heffing in de kilometerheffing voor vrachtwagens
+Taxe CO₂ dans le prélèvement kilométrique pour les camions
+CO₂-Abgabe in der Kilometerabgabe für Lastkraftwagen
+CO₂ charge in the kilometre charge for lorries
+
+Adviezen in vergunningsprocedures niet bindend
+Avis non contraignants dans les procédures de permis
+Gutachten in Genehmigungsverfahren nicht bindend
+Advice in permit procedures not binding
+
+Gewestakkoord over producentenverantwoordelijkheid en zwerfvuil
+Accord entre les Régions sur la responsabilité des producteurs et les déchets sauvages
+Abkommen der Regionen über Herstellerverantwortung und wilden Müll
+Agreement between the Regions on producer responsibility and litter
+
+Meer transparantie over subsidies in de begroting
+Plus de transparence sur les subventions dans le budget
+Mehr Transparenz über Zuschüsse im Haushalt
+More transparency about subsidies in the budget
+
+Versnelde uitrol van CO₂-pijpleidingen
+Déploiement accéléré des conduites de CO₂
+Schnellerer Ausbau von CO₂-Leitungen
+Faster roll-out of CO₂ pipelines
+
+Langere erkenning voor netwerkradio’s en lokale radio’s
+Agrément plus long pour les radios en réseau et les radios locales
+Längere Zulassung für Netzwerkradios und Lokalradios
+Longer licences for network radio and local radio stations
+
+Europese regels over gelijke behandeling en loontransparantie
+Règles européennes sur l’égalité de traitement et la transparence salariale
+Europäische Regeln zu Gleichbehandlung und Lohntransparenz
+European rules on equal treatment and pay transparency
+
+Wijziging van het Jeugddecreet: luisterlijn en subsidies
+Modification du décret sur la jeunesse : ligne d’écoute et subventions
+Änderung des Jugenddekrets: Zuhörtelefon und Zuschüsse
+Amendment of the Youth Decree: helpline and subsidies
+
+Enkelband vaker uitgesloten voor minderjarigen bij drugsfeiten
+Bracelet électronique plus souvent exclu pour les mineurs en cas de faits de drogue
+Elektronische Fußfessel für Minderjährige bei Drogendelikten öfter ausgeschlossen
+Ankle tag more often ruled out for minors in drug cases
+
+Studietoelagen in het hoger onderwijs en opvang in Brussel
+Allocations d’études dans l’enseignement supérieur et accueil d’enfants à Bruxelles
+Studienbeihilfen im Hochschulwesen und Kinderbetreuung in Brüssel
+Student grants in higher education and childcare in Brussels
+
+Loopbaankrediet in plaats van loopbaancheques
+Crédit-carrière au lieu de chèques-carrière
+Laufbahnguthaben statt Laufbahnschecks
+Career credit instead of career vouchers
+
+Bezit nakijken bij buitenlandse kandidaten voor een sociale woning
+Vérifier les biens immobiliers des candidats étrangers à un logement social
+Immobilienbesitz ausländischer Bewerber für Sozialwohnungen prüfen
+Checking the property of foreign applicants for social housing
+
+Europese samenwerking bij belastingen
+Coopération européenne en matière fiscale
+Europäische Zusammenarbeit bei Steuern
+European cooperation on taxation
+
+Diverse regels over omgeving, natuur en landbouw
+Règles diverses en matière d’environnement, de nature et d’agriculture
+Verschiedene Regeln zu Umwelt, Natur und Landwirtschaft
+Miscellaneous rules on environment, nature and agriculture
+
+Vlaams fonds voor producentenverantwoordelijkheid
+Fonds flamand pour la responsabilité des producteurs
+Flämischer Fonds für Herstellerverantwortung
+Flemish fund for producer responsibility
+
+Regels over luchtkwaliteit verplaatst naar het milieudecreet
+Règles sur la qualité de l’air transférées au décret sur l’environnement
+Regeln zur Luftqualität in das Umweltdekret verschoben
+Air quality rules moved to the environment decree
+
+Erfgoedlening en subsidies voor onroerend erfgoed
+Prêt patrimoine et subventions pour le patrimoine immobilier
+Denkmaldarlehen und Zuschüsse für Baudenkmäler
+Heritage loan and subsidies for built heritage
+
+Eigen minimumdoelen voor steinerscholen in het basisonderwijs
+Objectifs minimaux propres aux écoles Steiner dans l’enseignement fondamental
+Eigene Mindestziele für Steinerschulen in der Grundschule
+Separate minimum goals for Steiner schools in primary education
+
+Taalmaatregelen in het onderwijs
+Mesures linguistiques dans l’enseignement
+Sprachmaßnahmen im Unterricht
+Language measures in education
+
+Kaderdecreet Vlaamse Handhaving van toepassing op meer decreten
+Le décret-cadre sur le maintien flamand s’applique à davantage de décrets
+Rahmendekret über den flämischen Vollzug gilt für mehr Dekrete
+Framework Decree on Flemish Enforcement applies to more decrees
+
+Uitzondering voor 67-plussers bij onderbezette sociale woningen
+Exception pour les 67 ans et plus dans les logements sociaux sous-occupés
+Ausnahme für Personen ab 67 bei unterbelegten Sozialwohnungen
+Exception for people aged 67 and over in under-occupied social housing
+
+Wetteren naar een andere referentieregio
+Wetteren change de région de référence
+Wetteren wechselt die Referenzregion
+Wetteren moves to another reference region
+
+Vereiste kennis van het Nederlands in ondernemingen
+Connaissance requise du néerlandais dans les entreprises
+Erforderliche Niederländischkenntnisse in Unternehmen
+Required knowledge of Dutch in companies
+
+Verwerking van geboorte- en sterftegegevens
+Traitement des données de naissance et de décès
+Verarbeitung von Geburts- und Sterbedaten
+Processing of birth and death data
+
+Beloningstransparantie en gelijke beloning
+Transparence et égalité des rémunérations
+Entgelttransparenz und gleiches Entgelt
+Pay transparency and equal pay
+
+Inschrijvingsgeld voor taallessen en overgangsregeling voor de NT2-test
+Droit d’inscription aux cours de langue et régime transitoire pour le test NT2
+Einschreibegebühr für Sprachkurse und Übergangsregelung für den NT2-Test
+Enrolment fee for language courses and transitional rules for the NT2 test
+
+Onderwijsdecreet XXXVI
+Décret relatif à l’enseignement XXXVI
+Unterrichtsdekret XXXVI
+Education Decree XXXVI
+
+Sociaalrechtelijk toezicht in het beleidsdomein Werk
+Contrôle du droit social dans le domaine politique Emploi
+Sozialrechtliche Aufsicht im Politikbereich Arbeit
+Social law inspection in the Work policy area
+
+Algemene rekening van de Vlaamse Gemeenschap voor 2025
+Compte général de la Communauté flamande pour 2025
+Allgemeine Rechnung der Flämischen Gemeinschaft für 2025
+General accounts of the Flemish Community for 2025
+
+Europese regels voor de elektriciteitsmarkt en noodleveranciers
+Règles européennes sur le marché de l’électricité et les fournisseurs de secours
+Europäische Regeln für den Strommarkt und Notversorger
+European rules on the electricity market and emergency suppliers
+
+Nieuwe regels voor in- en uitvoer van wapens en militaire goederen
+Nouvelles règles sur l’importation et l’exportation d’armes et de biens militaires
+Neue Regeln für Ein- und Ausfuhr von Waffen und Militärgütern
+New rules on importing and exporting arms and military goods
+
+Samenvoeging van Vlaamse beleidsdomeinen en departementen
+Fusion de domaines politiques et de départements flamands
+Zusammenlegung flämischer Politikbereiche und Abteilungen
+Merger of Flemish policy areas and departments
+
+Hervorming van de regels voor FM- en digitale radio
+Réforme des règles sur la radio FM et numérique
+Reform der Regeln für UKW- und Digitalradio
+Reform of the rules for FM and digital radio
+
+Jaarlijkse deadline voor het Vlaams subsidieregister
+Échéance annuelle pour le registre flamand des subventions
+Jährliche Frist für das flämische Zuschussregister
+Annual deadline for the Flemish subsidy register
+
+Onderwijs en personeel in de gemeenschapsinstellingen
+Enseignement et personnel dans les institutions communautaires
+Unterricht und Personal in den Gemeinschaftseinrichtungen
+Education and staff in the community youth institutions
+
+Aanpassing van de uitgavenbegroting 2026
+Ajustement du budget des dépenses 2026
+Anpassung des Ausgabenhaushalts 2026
+Adjustment of the 2026 expenditure budget
+
+Aanpassing van de middelenbegroting 2026
+Ajustement du budget des Voies et Moyens 2026
+Anpassung des Einnahmenhaushalts 2026
+Adjustment of the 2026 revenue budget
+
+Uitzonderingen op de omgevingsvergunning voor defensie
+Exceptions au permis d’environnement pour la défense
+Ausnahmen von der Umweltgenehmigung für die Verteidigung
+Exceptions to the environmental permit for defence
+
+Programmadecreet bij de aanpassing van de begroting 2026
+Décret-programme lié à l’ajustement du budget 2026
+Programmdekret zur Anpassung des Haushalts 2026
+Programme decree for the adjustment of the 2026 budget
+
+Europese regels voor de aanleg van gigabitnetwerken
+Règles européennes pour l’installation de réseaux gigabit
+Europäische Regeln für den Ausbau von Gigabitnetzen
+European rules on the roll-out of gigabit networks
+
+Groeipakket: eerste stap naar één uitbetaler
+Groeipakket (allocations familiales) : première étape vers un seul organisme payeur
+Groeipakket (Kindergeld): erster Schritt zu einer einzigen Auszahlungsstelle
+Groeipakket (child benefit): first step towards a single paying body
+
+Schooltoeslag in het zevende jaar secundair onderwijs
+Allocation scolaire en septième année du secondaire
+Schulzuschlag im siebten Jahr der Sekundarschule
+School allowance in the seventh year of secondary education
+
+Europese regels over industriële emissies
+Règles européennes sur les émissions industrielles
+Europäische Regeln zu Industrieemissionen
+European rules on industrial emissions
+
+Jeugddelinquentierecht aangepast aan het nieuwe Strafwetboek
+Droit de la délinquance juvénile adapté au nouveau Code pénal
+Jugendstrafrecht an das neue Strafgesetzbuch angepasst
+Juvenile delinquency law adapted to the new Criminal Code
+
+Diverse decreten over wonen
+Divers décrets sur le logement
+Verschiedene Dekrete zum Wohnen
+Various decrees on housing
+
+Tijdelijk project met pioniersscholen voor inclusiever onderwijs
+Projet temporaire d’écoles pionnières pour un enseignement plus inclusif
+Befristetes Projekt mit Pionierschulen für inklusiveren Unterricht
+Temporary project with pioneer schools for more inclusive education
+
+Controle van het strafregister bij nieuwe medewerkers
+Contrôle du casier judiciaire des nouveaux collaborateurs
+Kontrolle des Strafregisters bei neuem Personal
+Criminal record checks for new staff
+
+Regeling van het aangepast vervoer
+Règles sur le transport adapté (mobilité réduite)
+Regeln für den angepassten Transport (eingeschränkte Mobilität)
+Rules on adapted transport (reduced mobility)
+
+Europese regels over politieke reclame, mediavrijheid en AI
+Règles européennes sur la publicité politique, la liberté des médias et l’IA
+Europäische Regeln zu politischer Werbung, Medienfreiheit und KI
+European rules on political advertising, media freedom and AI
+
+Vlaamse decreten aangepast aan het nieuwe Strafwetboek
+Décrets flamands adaptés au nouveau Code pénal
+Flämische Dekrete an das neue Strafgesetzbuch angepasst
+Flemish decrees adapted to the new Criminal Code
+
+Europese milieuregels en asbestafbouw
+Règles environnementales européennes et désamiantage
+Europäische Umweltregeln und Asbestabbau
+European environmental rules and asbestos removal
+
+Oppashulp ook voor begeleiding buitenshuis
+La garde à domicile aussi pour l’accompagnement à l’extérieur
+Betreuungshilfe auch für Begleitung außer Haus
+Home sitting services also for support outside the home
+
+Wijziging van de werk- en zorgtrajecten
+Modification des parcours de travail et de soins
+Änderung der Arbeits- und Betreuungswege
+Changes to the work and care pathways
+
+Subsidies voor stages bij multilaterale organisaties
+Subventions pour des stages dans des organisations multilatérales
+Zuschüsse für Praktika bei multilateralen Organisationen
+Subsidies for internships at multilateral organisations
+
+Uitzondering voor het verplaatsen van verontreinigd water of sediment
+Exception pour le déplacement d’eau ou de sédiments pollués
+Ausnahme für das Verlagern von verschmutztem Wasser oder Sediment
+Exception for moving polluted water or sediment
+
+Adviescommissie voor welzijnsvoorzieningen en pleegzorgers
+Commission consultative pour les structures d’aide sociale et les accueillants familiaux
+Beratungskommission für Sozialeinrichtungen und Pflegepersonen
+Advisory committee for welfare facilities and foster carers
+
+Salaris van de kinderrechtencommissaris
+Salaire de commissaire aux droits de l’enfant
+Gehalt im Amt des Kinderrechtskommissariats
+Salary of the Children’s Rights Commissioner
+
+Bijzonder wegtransport
+Transport routier spécial
+Besondere Straßentransporte
+Special road transport
+
+Inschrijvingen in Brussel en extra middelen voor de B-stroom
+Inscriptions à Bruxelles et moyens supplémentaires pour la filière B
+Einschreibungen in Brüssel und zusätzliche Mittel für den B-Zweig
+Enrolment in Brussels and extra funding for the B-stream
+
+Wijziging van het akkoord over het Afrikaans Ontwikkelingsfonds
+Modification de l’accord sur le Fonds africain de développement
+Änderung des Abkommens über den Afrikanischen Entwicklungsfonds
+Amendment of the agreement on the African Development Fund
+
+Partnerschap tussen de EU en Oezbekistan
+Partenariat entre l’UE et l’Ouzbékistan
+Partnerschaft zwischen der EU und Usbekistan
+Partnership between the EU and Uzbekistan
+
+Vermindering van methaanemissies in de energiesector
+Réduction des émissions de méthane dans le secteur de l’énergie
+Verringerung der Methanemissionen im Energiesektor
+Reducing methane emissions in the energy sector
+
+Personeel van De Rode Antraciet en Vocvo naar Justitie en Handhaving
+Personnel de De Rode Antraciet et Vocvo transféré à Justice et Maintien
+Personal von De Rode Antraciet und Vocvo wechselt zu Justiz und Vollzug
+Staff of De Rode Antraciet and Vocvo move to Justice and Enforcement
+
+Handhaving en registratie van toeristische logies
+Contrôle et enregistrement des hébergements touristiques
+Kontrolle und Registrierung touristischer Unterkünfte
+Enforcement and registration of tourist accommodation
+
+Uitzondering voor elektrische halsbanden bij interventiehonden
+Exception pour les colliers électriques des chiens d’intervention
+Ausnahme für Elektrohalsbänder bei Einsatzhunden
+Exception for electric collars on intervention dogs
+
+Diverse regels over welzijn, volksgezondheid en gezin
+Règles diverses sur le bien-être, la santé publique et la famille
+Verschiedene Regeln zu Wohlfahrt, Gesundheit und Familie
+Miscellaneous rules on welfare, public health and family
+
+Deontologie en integriteit in lokale en provinciale besturen
+Déontologie et intégrité dans les administrations locales et provinciales
+Berufsethik und Integrität in lokalen und provinzialen Verwaltungen
+Ethics and integrity in local and provincial authorities
+
+Nieuwe regels voor de Vlaamse toetsen
+Nouvelles règles pour les tests flamands
+Neue Regeln für die flämischen Tests
+New rules for the Flemish tests
+
+Verenigings- en organisatieregister
+Registre des associations et des organisations
+Vereins- und Organisationsregister
+Register of associations and organisations
+
+Subsidies voor de georganiseerde sportsector
+Subventions pour le secteur du sport organisé
+Zuschüsse für den organisierten Sport
+Subsidies for organised sport
+
+Constructieve motie van wantrouwen in de provincies
+Motion de méfiance constructive dans les provinces
+Konstruktives Misstrauensvotum in den Provinzen
+Constructive motion of no confidence in the provinces
+
+Subsidies voor lokaal sportbeleid
+Subventions pour la politique sportive locale
+Zuschüsse für die lokale Sportpolitik
+Subsidies for local sports policy
+
+Persoonsgegevens bij het Vlaams Verwerkingscentrum
+Données personnelles au Centre de traitement flamand (amendes routières)
+Personenbezogene Daten beim Flämischen Verarbeitungszentrum (Verkehrsbußgelder)
+Personal data at the Flemish Processing Centre (traffic fines)
+
+Verduidelijking van de regels over grote evenementen op tv
+Clarification des règles sur les grands événements à la télévision
+Klarstellung der Regeln zu Großereignissen im Fernsehen
+Clarification of the rules on major events on TV
+
+Programmadecreet bij de begroting 2027
+Décret-programme lié au budget 2027
+Programmdekret zum Haushalt 2027
+Programme decree for the 2027 budget
+
+Milieuregels voor vliegtuigexploitanten
+Règles environnementales pour les exploitants d’aéronefs
+Umweltregeln für Luftfahrzeugbetreiber
+Environmental rules for aircraft operators
+
+Teruggave van cultuurgoederen die de nazi’s roofden
+Restitution de biens culturels spoliés par les nazis
+Rückgabe von Kulturgütern, die die Nazis raubten
+Return of cultural goods looted by the Nazis
+
+Gezamenlijk voortraject voor pleegzorg en adoptie
+Parcours préparatoire commun pour l’accueil familial et l’adoption
+Gemeinsame Vorbereitung für Pflegefamilien und Adoption
+Joint preparatory track for foster care and adoption
+
+Uitgavenbegroting 2027
+Budget des dépenses 2027
+Ausgabenhaushalt 2027
+Expenditure budget 2027
+
+Middelenbegroting 2027
+Budget des Voies et Moyens 2027
+Einnahmenhaushalt 2027
+Revenue budget 2027
+
+Garanties voor de wettelijke bodemsaneringsplicht
+Garanties pour l’obligation légale d’assainissement du sol
+Garantien für die gesetzliche Bodensanierungspflicht
+Guarantees for the statutory duty to clean up soil
+
+Diverse regels over mobiliteit en vervoer
+Règles diverses en matière de mobilité et de transport
+Verschiedene Regeln zu Mobilität und Verkehr
+Miscellaneous rules on mobility and transport
+
+Samenwerkingsakkoord over verpakkingsafval
+Accord de coopération sur les déchets d’emballages
+Zusammenarbeitsabkommen über Verpackungsabfälle
+Cooperation agreement on packaging waste
+
+Opheffing van de centra voor deeltijds onderwijs
+Suppression des centres d’enseignement à temps partiel
+Auflösung der Zentren für Teilzeitunterricht
+Abolition of the centres for part-time education
+
+Begeleiding bij interlandelijke adoptie en voortraject pleegzorg
+Accompagnement de l’adoption internationale et parcours préparatoire à l’accueil familial
+Begleitung bei internationaler Adoption und Vorbereitung für Pflegefamilien
+Support for intercountry adoption and preparatory track for foster care
+
+Organisatie van de Huizen van het Kind
+Organisation des Maisons de l’enfant (Huizen van het Kind)
+Organisation der Häuser des Kindes (Huizen van het Kind)
+Organisation of the Huizen van het Kind (child and family centres)
+
+Nieuwe gemeentenaam Terwaas
+Nouveau nom de commune : Terwaas
+Neuer Gemeindename Terwaas
+New municipality name: Terwaas
+
+Nultolerantie voor alcohol in het verkeer
+Tolérance zéro pour l’alcool au volant
+Nulltoleranz für Alkohol am Steuer
+Zero tolerance for alcohol when driving
+
+Verbod op tekens van geloof of levensovertuiging voor federale ambtenaren
+Interdire les signes convictionnels aux fonctionnaires fédéraux
+Verbot religiöser und weltanschaulicher Zeichen für föderale Beamte
+Ban on signs of religion or belief for federal civil servants
+
+Euthanasie met een wilsverklaring voor wie later wilsonbekwaam wordt
+Euthanasie sur déclaration anticipée en cas d’incapacité acquise
+Euthanasie per Vorausverfügung für später nicht mehr Urteilsfähige
+Euthanasia by advance directive for people who later lose capacity
+
+Aanvullende dotaties aan de koninklijke familie afschaffen
+Supprimer les dotations complémentaires à la famille royale
+Zusätzliche Dotationen für die Königsfamilie abschaffen
+Abolish the additional allowances for the royal family
+
+Strengere regels en meer controle in de goksector
+Règles plus strictes et davantage de contrôle dans le secteur des jeux de hasard
+Strengere Regeln und mehr Kontrolle im Glücksspielsektor
+Stricter rules and more oversight in the gambling sector
+
+Burgerschapstest voor wie Belg wil worden
+Test de citoyenneté pour devenir Belge
+Staatsbürgertest für alle, die Belgier werden wollen
+Citizenship test for people who want to become Belgian
+
+Krimpflatie en andere misleidende marketing aanpakken
+Lutter contre la réduflation et d’autres pratiques commerciales trompeuses
+Gegen Shrinkflation und anderes irreführendes Marketing vorgehen
+Tackling shrinkflation and other misleading marketing
+
+Fitnesscontracten makkelijker opzeggen
+Résilier plus facilement un contrat de fitness
+Fitnessverträge leichter kündigen
+Making gym contracts easier to cancel
+
+Invoering van het rijbewijs met punten
+Instauration du permis de conduire à points
+Einführung des Führerscheins mit Punkten
+Introduction of a points-based driving licence
+
+Miljonairstaks op vermogens vanaf 5 miljoen euro
+Taxe des millionnaires sur les patrimoines à partir de 5 millions d’euros
+Millionärssteuer auf Vermögen ab 5 Millionen Euro
+Millionaires’ tax on wealth of 5 million euros or more
+
+Verplicht alarm op kinderzitjes in de auto
+Alarme obligatoire sur les sièges enfants en voiture
+Alarmpflicht für Kindersitze im Auto
+Mandatory alarm on child car seats
+
+Verbeurdverklaring van de auto bij rijden met een rijverbod
+Confiscation du véhicule en cas de conduite malgré une déchéance
+Einziehung des Autos bei Fahren trotz Fahrverbot
+Confiscation of the car for driving while disqualified
+
+Lokale gebruiken beschermen tegen rechtszaken over geluid en geur
+Protéger les usages locaux contre les actions en justice pour bruit et odeurs
+Lokale Bräuche vor Klagen wegen Lärm und Geruch schützen
+Protecting local customs from lawsuits over noise and smells
+
+Btw op levensmiddelen afschaffen
+Supprimer la TVA sur les denrées alimentaires
+Mehrwertsteuer auf Lebensmittel abschaffen
+Abolish VAT on food
+
+Papieren kasticket enkel nog op vraag van de klant
+Ticket de caisse papier uniquement à la demande du client
+Kassenbon auf Papier nur noch auf Wunsch des Kunden
+Paper receipts only at the customer’s request
+
+Onkostenvergoeding van parlementsleden volledig belasten
+Imposer entièrement l’indemnité de frais des parlementaires
+Kostenpauschale der Abgeordneten voll besteuern
+Fully tax the expense allowance of members of parliament
+
+Geroofde kunst uit de Franse tijd terugvragen
+Demander la restitution d’œuvres d’art pillées sous l’occupation française
+In der Franzosenzeit geraubte Kunst zurückfordern
+Reclaiming artworks looted under French occupation
+
+Fooien vrijstellen van belasting
+Exonérer les pourboires d’impôt
+Trinkgelder von der Steuer befreien
+Exempt tips from tax
+
+8 mei als wettelijke feestdag
+Le 8 mai comme jour férié légal
+8. Mai als gesetzlicher Feiertag
+8 May as a public holiday
+
+Overheidsinstelling die toegang tot bankautomaten waarborgt
+Un organisme public pour garantir l’accès aux distributeurs de billets
+Öffentliche Einrichtung für den Zugang zu Geldautomaten
+A public body to guarantee access to cash machines
+
+Verbod op dynamische prijzen voor tickets van cultuur en sport
+Interdire les prix dynamiques pour les billets de culture et de sport
+Verbot dynamischer Preise bei Tickets für Kultur und Sport
+Ban on dynamic pricing for culture and sports tickets
+
+Taalvereiste Nederlands en Frans voor federale ministers
+Exigence de français et de néerlandais pour les ministres fédéraux
+Niederländisch und Französisch als Pflicht für föderale Minister
+Dutch and French language requirement for federal ministers
+
+Genaderecht van de Koning uit de Grondwet halen
+Retirer le droit de grâce du Roi de la Constitution
+Begnadigungsrecht des Königs aus der Verfassung streichen
+Remove the King’s right of pardon from the Constitution
+
+Werken op de trein als werktijd: studie en proefproject
+Travail dans le train comme temps de travail : étude et projet pilote
+Arbeiten im Zug als Arbeitszeit: Studie und Pilotprojekt
+Working on the train as working time: study and pilot project
+
+Verplichte gemeenschapsdienst voor jongeren
+Service communautaire obligatoire pour les jeunes
+Verpflichtender Gemeinschaftsdienst für junge Menschen
+Compulsory community service for young people
+
+Verplichte drugstest voor politici en topambtenaren
+Test de dépistage de drogues obligatoire pour politiques et hauts fonctionnaires
+Verpflichtender Drogentest für Politiker und Spitzenbeamte
+Mandatory drug tests for politicians and senior officials
+
+Online anonimiteit opheffen en leeftijd controleren op sociale media
+Lever l’anonymat en ligne et contrôler l’âge sur les réseaux sociaux
+Anonymität im Netz aufheben und Alter in sozialen Medien prüfen
+End online anonymity and check age on social media
+
+Legale en gereguleerde cannabismarkt
+Un marché légal et réglementé du cannabis
+Legaler und regulierter Cannabismarkt
+Legal and regulated cannabis market
+
+Strengere aanpak van ongewenste telemarketing
+Lutter plus efficacement contre le télémarketing non désiré
+Strengeres Vorgehen gegen unerwünschtes Telemarketing
+Tougher action against unwanted telemarketing
+
+Combinatie van fiets en trein promoten
+Promouvoir la combinaison du vélo et du train
+Kombination von Fahrrad und Zug fördern
+Promoting the combination of bike and train
+
+Helmplicht, snelheidslimiet en verplichte verzekering voor e-steps
+Casque, limite de vitesse et assurance obligatoires pour les trottinettes électriques
+Helmpflicht, Tempolimit und Versicherungspflicht für E-Scooter
+Compulsory helmets, speed limit and insurance for e-scooters
+
+Games, e-sports en livestreams om militairen aan te werven
+Jeux vidéo, e-sports et streaming pour recruter des militaires
+Videospiele, E-Sports und Livestreams, um Soldaten anzuwerben
+Games, e-sports and livestreams to recruit soldiers
+
+Belasting op meerwaarden op aandelen en andere beleggingen
+Impôt sur les plus-values sur actions et autres placements
+Steuer auf Kursgewinne bei Aktien und anderen Anlagen
+Tax on capital gains from shares and other investments
+
+Betere erkenning en zorgtraject voor fibromyalgie
+Meilleure reconnaissance et trajet de soins pour la fibromyalgie
+Bessere Anerkennung und Behandlungspfad bei Fibromyalgie
+Better recognition and a care pathway for fibromyalgia
+
+Inkomen waarborgen voor ouders van een kind met een handicap
+Garantir un revenu aux parents d’un enfant en situation de handicap
+Einkommen für Eltern eines Kindes mit Behinderung sichern
+Securing an income for parents of a child with a disability
+
+Nieuwe regeling voor vrijwillige overuren
+Nouveau régime des heures supplémentaires volontaires
+Neue Regelung für freiwillige Überstunden
+New rules on voluntary overtime
+
+Opzeg van één week in de eerste zes maanden van een contract
+Préavis d’une semaine pendant les six premiers mois d’un contrat
+Eine Woche Kündigungsfrist in den ersten sechs Monaten eines Vertrags
+One week’s notice in the first six months of a contract
+
+Gouden munt met de beeltenis van prinses Elisabeth
+Pièce d’or à l’effigie de la princesse Élisabeth
+Goldmünze mit dem Bildnis von Prinzessin Elisabeth
+Gold coin bearing the image of Princess Elisabeth
+
+Pensioenhervorming met een malus en een bonus
+Réforme des pensions avec un malus et un bonus
+Rentenreform mit Malus und Bonus
+Pension reform with a penalty and a bonus
+
+Tot zes keer per jaar bloed geven
+Donner son sang jusqu’à six fois par an
+Bis zu sechsmal pro Jahr Blut spenden
+Donating blood up to six times a year
+
+Alcohol uit automaten opnieuw toelaten, onder voorwaarden
+Autoriser à nouveau l’alcool dans les distributeurs, sous conditions
+Alkohol aus Automaten unter Bedingungen wieder erlauben
+Allow alcohol from vending machines again, under conditions
+
+Lening van 100 procent voor starters op de woningmarkt
+Prêt à 100 % pour l’achat d’un premier logement
+Kredit über 100 Prozent für die erste eigene Wohnung
+100 per cent mortgage for first-time buyers
+
+Flexi-jobs uitgebreid naar meer sectoren
+Flexi-jobs étendus à davantage de secteurs
+Flexi-Jobs auf mehr Sektoren ausgeweitet
+Flexi-jobs extended to more sectors
+
+21 juli als feestdag vervangen door feestdagen van de gemeenschappen
+Remplacer le 21 juillet férié par les fêtes des communautés
+21. Juli als Feiertag durch Feiertage der Gemeinschaften ersetzen
+Replace the 21 July holiday with the communities’ own holidays
+
+Aparte regels voor solden en sperperiode afschaffen
+Supprimer les règles spécifiques sur les soldes et la période d’attente
+Eigene Regeln für Schlussverkauf und Sperrfrist abschaffen
+Abolish the separate rules on sales and the pre-sales period
+
+Verbod op vuurwerk van categorie F2 voor particulieren
+Interdire les feux d’artifice de catégorie F2 aux particuliers
+Verbot von Feuerwerk der Kategorie F2 für Privatpersonen
+Ban on category F2 fireworks for private individuals
+
+Lijststem bepaalt niet meer welke kandidaten verkozen zijn
+La case de tête ne détermine plus quels candidats sont élus
+Listenstimme bestimmt nicht mehr, welche Kandidaten gewählt sind
+List votes no longer decide which candidates are elected
+
+Bescherming van beeld en stem tegen deepfakes
+Protéger l’image et la voix contre les deepfakes
+Schutz von Bild und Stimme vor Deepfakes
+Protecting image and voice against deepfakes
+
+Restbedrag op festivalbandjes terugbetalen
+Rembourser le solde des bracelets de festival
+Restguthaben auf Festivalbändern zurückzahlen
+Refunding leftover credit on festival wristbands
+
+Ouderschapsverlof tot het kind 18 jaar is
+Congé parental jusqu’aux 18 ans de l’enfant
+Elternurlaub bis zum 18. Geburtstag des Kindes
+Parental leave until the child turns 18
+
+Korter zomerreces voor de Kamer
+Des vacances parlementaires d’été plus courtes pour la Chambre
+Kürzere Sommerpause für die Kammer
+A shorter summer recess for the Chamber
+
+Gezonde slaap bevorderen als thema van volksgezondheid
+Promouvoir un sommeil sain comme enjeu de santé publique
+Gesunden Schlaf als Thema der Volksgesundheit fördern
+Promoting healthy sleep as a public health issue
+
+Snel een akkoord over de overname van de kerncentrales door de Staat
+Un accord rapide sur la reprise des centrales nucléaires par l’État
+Rasche Einigung über die Übernahme der Kernkraftwerke durch den Staat
+Swift agreement on the State taking over the nuclear power plants

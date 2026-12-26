@@ -1,0 +1,216 @@
+# Zoekwoorden in het Frans, Duits en Engels. De meeste bronteksten zijn Nederlands: wie "Rente" of "prison" typt,
+# krijgt zo ook wat onder "pensioen" of "gevangenis" staat.
+# Eén regel per begrip: nederlands|frans|duits|engels. Varianten staan met een komma ertussen.
+# In de eerste kolom staan woorden of stukken van woorden die in de titels voorkomen. Accenten en hoofdletters tellen niet mee.
+
+# Werk, pensioen en sociale zekerheid
+pensioen|pension,retraite|Rente,Ruhestand,Pension|pension,retirement
+werkloos,werkloze|chômage,chômeur|Arbeitslosigkeit,Arbeitslose,Arbeitslosengeld|unemployment,unemployed
+werkgever|employeur|Arbeitgeber|employer
+werknemer|travailleur,salarié|Arbeitnehmer|employee,worker
+arbeidsmarkt|marché du travail|Arbeitsmarkt|labour market,labor market
+arbeidsongeval|accident du travail,accidents du travail|Arbeitsunfall,Arbeitsunfälle|accident at work,workplace accident
+loon,lonen|salaire|Lohn,Löhne,Gehalt|wage,salary,salaries
+minimumloon|salaire minimum|Mindestlohn|minimum wage
+indexering,loonindex|indexation|Indexierung|indexation
+staking|grève|Streik|strike
+ontslag|licenciement|Kündigung,Entlassung|dismissal,layoff,redundancy
+herstructurering|restructuration|Umstrukturierung|restructuring
+zelfstandige|indépendant|Selbstständige,Selbständige|self-employed
+langdurig zieken,langdurig ziek|malades de longue durée,malade de longue durée|Langzeitkranke|long-term sick,long-term illness
+arbeidsongeschikt|incapacité de travail|Arbeitsunfähigkeit|incapacity for work
+sociale zekerheid|sécurité sociale|soziale Sicherheit,Sozialversicherung|social security
+uitkering|allocation|Sozialleistung|benefit
+leefloon|revenu d'intégration|Eingliederungseinkommen|integration income
+armoede|pauvreté|Armut|poverty
+kinderbijslag,groeipakket|allocations familiales|Kindergeld|child benefit
+kinderopvang|crèche,garde d'enfants,accueil de la petite enfance|Kinderbetreuung,Kita|childcare,nursery
+ouderschapsverlof|congé parental|Elternzeit|parental leave
+flexi-job|flexijob|Flexijob|flexijob
+
+# Gezondheid
+gezondheid|santé|Gesundheit|health
+ziekenhuis,ziekenhuizen|hôpital,hôpitaux|Krankenhaus,Krankenhäuser|hospital
+huisarts|médecin généraliste,généraliste|Hausarzt,Hausärzte|general practitioner,family doctor
+artsen,huisarts|médecin|Arzt,Ärzte|doctor
+geneesmiddel,medicijn|médicament|Arzneimittel,Medikament|medicine,medication
+tandarts|dentiste|Zahnarzt,Zahnärzte|dentist
+verpleegkundige|infirmier,infirmière|Krankenpfleger,Pflegepersonal|nurse
+geestelijke gezondheid,psychisch,psychiatri|santé mentale|psychische Gesundheit|mental health
+vaccin|vaccin,vaccination|Impfung,Impfstoff|vaccine,vaccination
+ziekteverzekering,ziekenfonds|assurance maladie,mutualité|Krankenversicherung,Krankenkasse|health insurance
+abortus,zwangerschapsafbreking|avortement,IVG|Abtreibung,Schwangerschaftsabbruch|abortion
+euthanasie|euthanasie|Sterbehilfe|euthanasia
+kanker|cancer|Krebs|cancer
+ouderen,woonzorg|personnes âgées,maison de repos,maisons de repos|Altenpflege,Senioren,Pflegeheim|elderly,nursing home,care home
+handicap|handicap,personnes handicapées|Behinderung|disability,disabilities
+tabak,roken|tabac|Tabak,Rauchen|tobacco,smoking
+alcohol|alcool|Alkohol|alcohol
+voedsel,voeding|alimentation,alimentaire|Lebensmittel,Ernährung|food
+jeugdhulp|aide à la jeunesse|Jugendhilfe|youth care
+
+# Justitie en veiligheid
+politie|police|Polizei|police
+gevangenis,gevangen|prison|Gefängnis,Gefängnisse|prison,jail
+overbevolking|surpopulation|Überbelegung|overcrowding
+justitie,gerecht|justice|Justiz|justice
+rechtbank|tribunal,tribunaux|Gericht|court
+strafrecht,strafwetboek|droit pénal,code pénal|Strafrecht,Strafgesetzbuch|criminal law,criminal code
+geweld|violence|Gewalt|violence
+partnergeweld,intrafamiliaal geweld|violence conjugale,violences conjugales|häusliche Gewalt|domestic violence
+femicide,feminicide|féminicide|Femizid|femicide
+verkrachting,seksueel geweld|viol,violences sexuelles|Vergewaltigung,sexuelle Gewalt|rape,sexual violence
+drugs|drogue,stupéfiants|Drogen|drugs
+drugshandel,drugsgeweld,drugscriminaliteit|trafic de drogue,narcotrafic|Drogenhandel|drug trafficking
+criminaliteit,misdaad|criminalité|Kriminalität|crime
+terreur,terrorisme|terrorisme|Terrorismus,Terror|terrorism
+wapen|arme|Waffe,Waffen|weapon,arms,guns
+brandweer|pompiers|Feuerwehr|fire service,firefighter
+slachtoffer|victime|Opfer|victim
+jongeren,jeugd|jeunes,jeunesse|Jugend,Jugendliche|youth,young people
+kinderen,kind|enfant|Kinder,Kind|children,child
+fraude|fraude|Betrug|fraud
+witwas|blanchiment|Geldwäsche|money laundering
+corruptie|corruption|Korruption|corruption
+gegevensbescherming,privacy|vie privée,protection des données|Datenschutz|privacy,data protection
+cyber|cybersécurité,cyberattaque|Cybersicherheit,Cyberangriff|cybersecurity,cyberattack
+klokkenluider|lanceur d'alerte,lanceurs d'alerte|Hinweisgeber,Whistleblower|whistleblower
+
+# Asiel en samenleven
+asiel|asile|Asyl|asylum
+migratie|migration|Migration,Zuwanderung|migration,immigration
+vluchteling|réfugié|Flüchtling|refugee
+grenscontrole,grens|frontière,contrôle aux frontières|Grenze,Grenzkontrolle|border
+terugkeer,uitwijzing|expulsion,éloignement|Rückkehr,Abschiebung|deportation,expulsion
+nationaliteit|nationalité|Staatsangehörigkeit|nationality,citizenship
+inburgering,integratie|intégration|Integration|integration
+racisme,discriminatie|racisme,discrimination|Rassismus,Diskriminierung|racism,discrimination
+hoofddoek|voile,foulard|Kopftuch|headscarf
+vrouw|femme|Frau,Frauen|women,woman
+gelijke kansen|égalité des chances|Chancengleichheit,Gleichstellung|equal opportunities,gender equality
+erediensten,religie|cultes,religion|Religion|religion,worship
+erfenis,erfrecht,erfbelasting|héritage,succession|Erbschaft,Erbrecht|inheritance
+huwelijk,echtscheiding|mariage,divorce|Ehe,Scheidung|marriage,divorce
+adoptie|adoption|Adoption|adoption
+draagmoeder|gestation pour autrui,mère porteuse|Leihmutterschaft|surrogacy
+
+# Mobiliteit
+trein,nmbs|train,SNCB|Zug,Züge,Eisenbahn,Bahn|train,railway
+spoor,infrabel|rail,chemin de fer|Schiene|rail
+bussen,buslijn,de lijn|bus|Bus,Busse|bus,buses
+openbaar vervoer|transports en commun,transport public,transports publics|Nahverkehr,öffentlicher Verkehr|public transport
+fiets|vélo,cycliste|Fahrrad,Fahrräder|bicycle,bike,cycling
+wagen,voertuig|voiture,véhicule|Auto,Fahrzeug|car,vehicle
+verkeersveiligheid,verkeer|sécurité routière,circulation|Verkehrssicherheit,Verkehr|road safety,traffic
+rijbewijs|permis de conduire|Führerschein|driving licence,driving license
+snelweg,ringweg|autoroute|Autobahn|motorway,highway
+luchthaven|aéroport|Flughafen|airport
+haven|port|Hafen|port,harbour
+vliegtuig,luchtvaart|avion,aviation|Flugzeug,Luftfahrt|plane,aircraft,aviation
+wegenwerken,wegennet|travaux routiers,routes|Straßen,Straßenbau|roads,roadworks
+
+# Onderwijs
+onderwijs|enseignement,éducation|Bildung,Unterricht|education
+school,scholen|école|Schule|school
+leerkracht,leraar,leraren|enseignant,professeur|Lehrer,Lehrkraft,Lehrkräfte|teacher
+student|étudiant|Student,Studierende|student
+universiteit|université|Universität|university,universities
+leerling|élève|Schüler|pupil
+kleuter|maternelle|Kindergarten|nursery school,preschool
+
+# Wonen, energie en milieu
+woning,wonen,huisvesting|logement|Wohnung,Wohnen|housing
+huur|loyer,location|Miete|rent
+sociale woning,sociale huur|logement social,logements sociaux|Sozialwohnung,sozialer Wohnungsbau|social housing
+dakloos,daklozen,dakloosheid|sans-abri,sans-abrisme|Obdachlose,Obdachlosigkeit|homeless,homelessness
+energie|énergie|Energie|energy
+elektriciteit,stroom|électricité|Strom,Elektrizität|electricity
+aardgas,gasprijs,gasnet|gaz|Gas,Erdgas|gas
+kernenergie,kerncentrale,nucleair,kernuitstap|nucléaire|Kernenergie,Kernkraft,Atomkraft|nuclear
+zonnepan|panneaux solaires,panneau solaire|Solaranlage,Photovoltaik|solar panel,solar energy
+windmolen,windenergie,windturbine|éolienne,éolien|Windrad,Windkraft|wind turbine,wind energy,wind farm
+warmtepomp|pompe à chaleur,pompes à chaleur|Wärmepumpe|heat pump
+klimaat|climat|Klima|climate
+milieu|environnement|Umwelt|environment
+uitstoot,emissie|émission|Emission|emission
+stikstof|azote|Stickstoff|nitrogen
+water|eau|Wasser|water
+overstroming|inondation|Überschwemmung,Hochwasser|flood,flooding
+droogte|sécheresse|Dürre,Trockenheit|drought
+afval|déchet|Abfall,Müll|waste
+natuur|nature|Natur|nature
+bossen,ontbossing|forêt|Wald,Wälder|forest
+landbouw|agriculture|Landwirtschaft|agriculture,farming
+landbouwer,boeren|agriculteur,fermier|Landwirt,Bauern|farmer
+dierenwelzijn,dieren|bien-être animal,animaux|Tierschutz,Tiere|animal welfare,animals
+visserij|pêche|Fischerei|fishing,fisheries
+
+# Geld en ondernemen
+begroting|budget|Haushalt|budget
+belasting,fiscale,fiscaal|impôt,taxe,fiscalité|Steuer,Steuern|tax
+btw|TVA|Mehrwertsteuer|VAT
+bank|banque|Bank|bank
+meerwaarde|plus-value|Kapitalertragsteuer,Kapitalertragssteuer|capital gains
+koopkracht|pouvoir d'achat|Kaufkraft|purchasing power
+inflatie|inflation|Inflation|inflation
+schuld|dette|Schulden|debt
+subsidie|subvention,subside|Subvention,Zuschuss|subsidy,subsidies
+bedrijf,bedrijven,onderneming|entreprise|Unternehmen,Betrieb|company,companies,business
+kmo|PME|KMU|SME
+winkel|magasin|Geschäft,Laden,Geschäfte|shop
+handel|commerce|Handel|trade
+economie|économie|Wirtschaft|economy
+douane|douane|Zoll|customs
+toerisme|tourisme|Tourismus|tourism
+consument|consommateur|Verbraucher|consumer
+verzekering|assurance|Versicherung|insurance
+loterij,kansspel,gokken|jeux de hasard,loterie|Glücksspiel,Lotterie|gambling,lottery
+
+# Buitenland en defensie
+defensie,leger|défense,armée|Verteidigung,Armee|defence,defense,army
+oorlog|guerre|Krieg|war
+rusland,russisch|Russie|Russland|Russia
+oekraine|Ukraine|Ukraine|Ukraine
+palestina,gaza|Palestine|Palästina|Palestine
+navo|OTAN|NATO|NATO
+europese unie|Union européenne|Europäische Union|European Union
+buitenlandse zaken|affaires étrangères|auswärtige Angelegenheiten|foreign affairs
+ontwikkelingssamenwerking|coopération au développement|Entwicklungszusammenarbeit|development cooperation
+verenigde staten|États-Unis|Vereinigte Staaten,USA|United States,USA
+drone|drone|Drohne|drone
+
+# Digitaal, media, cultuur en sport
+artificiele intelligentie,kunstmatige intelligentie|intelligence artificielle|künstliche Intelligenz|artificial intelligence
+sociale media|réseaux sociaux|soziale Medien,soziale Netzwerke|social media
+digitaal,digitale,digitalisering|numérique,digitalisation|digital,Digitalisierung|digital,digitalisation
+media,omroep,vrt|médias|Medien,Rundfunk|media,broadcaster
+bpost|poste|Post|post office
+cultuur|culture|Kultur|culture
+erfgoed|patrimoine|Kulturerbe,Denkmalschutz|heritage
+voetbal|football|Fußball|football,soccer
+sport|sport|Sport|sport
+
+# Bestuur en plaatsen
+verkiezing|élection|Wahl,Wahlen|election
+gemeente|commune|Gemeinde|municipality,municipalities
+grondwet|constitution|Verfassung|constitution
+koning,koninklijk|roi,famille royale|König,Königshaus|king,royal family
+regering|gouvernement|Regierung|government
+ambtenaar,ambtenaren|fonctionnaire|Beamte|civil servant
+taalwet,taalgebruik|emploi des langues|Sprachgesetz|use of languages
+brussel|Bruxelles|Brüssel|Brussels
+antwerpen|Anvers|Antwerpen|Antwerp
+gent|Gand|Gent|Ghent
+vlaams,vlaanderen|flamand,Flandre|flämisch,Flandern|Flemish,Flanders
+waals,wallonie|wallon,Wallonie|wallonisch,Wallonien|Walloon,Wallonia
+belgie,belgisch|Belgique,belge|Belgien,belgisch|Belgium,Belgian
+federaal,federale|fédéral|föderal|federal
+europees,europese|européen|europäisch|European
+
+# Woorden uit het parlement
+wetsvoorstel|proposition de loi|Gesetzesvorschlag|members' bill
+wetsontwerp|projet de loi|Gesetzentwurf|government bill
+commissie|commission|Ausschuss|committee
+plenair|plénière|Plenum,Plenarsitzung|plenary
+aangenomen|adopté|angenommen|adopted
+verworpen|rejeté|abgelehnt|rejected

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="nl-BE">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plenair.be | Vragen, stemmingen en wetgeving</title>
+<meta name="description" content="Doorzoek vragen, stemmingen en wetgeving van de Kamer, het Vlaams Parlement en het Europees Parlement. Volg elk dossier van begin tot einde, met de officiële bronnen erbij.">
+<meta property="og:title" content="Plenair.be"><meta property="og:description" content="Wat werd er gestemd, voorgesteld en gevraagd in het parlement?"><meta property="og:locale" content="nl_BE"><meta property="og:image" content="https://plenair.be/deel.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#011736">
+<link rel="alternate" hreflang="nl" href="https://plenair.be/"><link rel="alternate" hreflang="fr" href="https://plenair.be/?taal=fr"><link rel="alternate" hreflang="de" href="https://plenair.be/?taal=de"><link rel="alternate" hreflang="en" href="https://plenair.be/?taal=en">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,@@icoon.svg@@"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>@@site.css@@
+@@explore.css@@
+@@home.css@@
+@@week.css@@
+@@schoon.css@@
+
+@@wegwijs.css@@
+
+@@stemhal.css@@
+
+@@europa.css@@
+
+@@fiche.css@@
+
+@@winter.css@@
+
+@@geld.css@@
+</style></head>
+<body>
+<script>
+// De taal staat in het adres (?taal=fr) of in de voorkeur van de lezer. Anders is het Nederlands.
+{let t=new URLSearchParams(location.search).get('taal');try{if(!['nl','fr','de','en'].includes(t))t=localStorage.getItem('plenair-taal');else localStorage.setItem('plenair-taal',t)}catch{}
+if(['fr','de','en'].includes(t)){const h=document.documentElement;h.dataset.taal=t;h.lang=t==='en'?'en':t+'-BE';h.classList.add('wacht');setTimeout(()=>h.classList.remove('wacht'),9000);
+// Elke taal zit in een eigen bestand naast de pagina, zodat wie Nederlands leest niets extra laadt.
+window.taalPakket=new Promise(klaar=>{window.plenairTaal=klaar;const s=document.createElement('script');s.src=@@taalbestanden@@[t];s.onerror=()=>klaar(null);document.head.append(s)})}}
+// Winterkleedje van december tot en met februari
+if([11,0,1].includes(new Date().getMonth()))document.documentElement.classList.add('winter');
+try{const pref=localStorage.getItem('plenair-mode');document.documentElement.classList.toggle('dark',pref?pref==='dark':matchMedia('(prefers-color-scheme: dark)').matches)}catch{}
+</script>
+<img hidden id="styleguide" alt="" src="data:image/png;base64,@@brand.png@@">
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="hulp" id="top" role="region" aria-label="Weergave en hulp"><div class="wrap"><span class="motto">Onafhankelijk parlementair overzicht</span><div class="set">
+<div class="taalkeuze" role="group" aria-label="Taal, Langue, Sprache, Language" lang="mul"><button type="button" data-taal="nl" lang="nl" aria-pressed="true" title="Nederlands"><span aria-hidden="true">NL</span><span class="vh">Nederlands</span></button><button type="button" data-taal="fr" lang="fr" aria-pressed="false" title="Français"><span aria-hidden="true">FR</span><span class="vh">Français</span></button><button type="button" data-taal="de" lang="de" aria-pressed="false" title="Deutsch"><span aria-hidden="true">DE</span><span class="vh">Deutsch</span></button><button type="button" data-taal="en" lang="en" aria-pressed="false" title="English"><span aria-hidden="true">EN</span><span class="vh">English</span></button></div>
+<div class="letters" role="group" aria-label="Tekstgrootte"><span aria-hidden="true">Tekst</span><button type="button" data-tekst="1" aria-label="Normale tekst">A</button><button type="button" data-tekst="2" aria-label="Grotere tekst">A</button><button type="button" data-tekst="3" aria-label="Grootste tekst">A</button></div>
+<button type="button" id="theme"></button><a href="#bewaard" aria-label="Bewaard"><i data-i="bookmark"></i><span class="lang">Bewaard</span> <span id="amount"></span></a><a href="#over">Over<span class="lang"> Plenair</span></a>
+</div></div></div>
+<header><div class="wrap head">
+<a href="#overzicht" aria-label="Plenair.be startpagina"><canvas id="brand" width="384" height="80" role="img" aria-label="Plenair.be"></canvas></a>
+<nav id="navigation" aria-label="Hoofdmenu">
+<div class="groep" data-p="overzicht"><a href="#overzicht">Start</a></div>
+<div class="groep" data-p="week"><a href="#week">Week</a></div>
+<div class="groep" data-p="vragen politici cijfers"><a href="#vragen">Vragen</a><div class="onder"><a href="#vragen">Alle vragen</a><a href="#politici">Vraagstellers</a><a href="#cijfers">Vragen in cijfers</a></div></div>
+<div class="groep" data-p="stemmingen stemoverzicht stemgedrag stemtest"><a href="#stemmingen">Stemmingen</a><div class="onder"><a href="#stemmingen">Alle stemmingen</a><a href="#stemoverzicht">Wie stemde wat?</a><a href="#stemgedrag">Wie stemt met wie?</a><a href="#stemtest">Stemtest</a></div></div>
+<div class="groep" data-p="voorstellen commissies themas taken"><a href="#voorstellen">Wetgeving</a><div class="onder"><a href="#voorstellen">Voorstellen en ontwerpen</a><a href="#commissies">Commissies</a><a href="#themas">Thema’s</a><a href="#taken">Wie beslist wat?</a></div></div>
+<div class="groep" data-p="europees eu-wetten eu-leden eu-belgie"><a href="#europees">Europa</a><div class="onder"><a href="#europees">Overzicht</a><a href="#eu-wetten">Europese wetten</a><a href="#eu-leden">Belgische leden</a><a href="#eu-belgie">Europa in onze wetten</a></div></div>
+<div class="groep" data-p="zittingen"><a href="#zittingen">Zittingen</a></div>
+<div class="groep" data-p="leden ministers ranglijst"><a href="#leden">Politici</a><div class="onder"><a href="#leden">Parlementsleden</a><a href="#ministers">Ministers</a><a href="#ranglijst">Ranglijst</a></div></div>
+<div class="groep" data-p="begroting jouw-begroting"><a href="#begroting">Begroting</a><div class="onder"><a href="#begroting">Ontvangsten en uitgaven</a><a href="#jouw-begroting">Jouw begroting</a></div></div>
+<div class="groep smal" data-p="over"><a href="#over">Over Plenair</a></div>
+</nav>
+<button type="button" class="button" id="hamburger" aria-controls="navigation" aria-expanded="false"><i data-i="menu"></i> Menu</button>
+</div></header>
+<nav id="subnav" aria-label="Rubriek" hidden></nav>
+<section class="hero" aria-label="Titel en zoeken"><div class="wrap banner">
+
+<div class="intro"><nav id="kruimel" aria-label="Kruimelpad"></nav><div id="merk" hidden></div><h1 tabindex="-1">Wat speelt er in<br>het parlement<span>?</span></h1>
+<p>Volg de Kamer, het Vlaams Parlement en de Belgen in het Europees Parlement.</p>
+<form id="search" role="search"><i data-i="search"></i><input id="query" type="search" aria-label="Zoek op onderwerp, politicus of minister" placeholder="Zoek op onderwerp, naam of dossiernummer…" maxlength="120"><button>Zoek</button></form><p class="tryline"><span>Probeer</span><button type="button" data-try="pensioen">pensioen</button><button type="button" data-try="De Lijn">De Lijn</button><button type="button" data-try="gevangenis">gevangenis</button><button type="button" data-try="&quot;kunstmatige intelligentie&quot;">“kunstmatige intelligentie”</button></p><div class="herofollow"><span>Volg ons</span><div class="socials mini"><a href="https://www.instagram.com/plenair.be/" target="_blank" rel="noopener me" class="instagram" aria-label="Plenair.be op Instagram"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="full" cx="16.9" cy="7.1" r="1.1"/></svg></i></a><a href="https://www.facebook.com/profile.php?id=61596847297787" target="_blank" rel="noopener me" class="facebook" aria-label="Plenair.be op Facebook"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="full" d="M13.6 21v-7.6h2.6l.45-3.1H13.6V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1C16.5 4.05 15.6 4 14.6 4c-2.4 0-4 1.4-4 4v2.3H7.9v3.1h2.7V21z"/></svg></i></a><a href="https://www.youtube.com/@plenair-be" target="_blank" rel="noopener me" class="youtube" aria-label="Plenair.be op YouTube"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="full" d="M10 9l5 3-5 3z"/></svg></i></a><a href="https://www.tiktok.com/@plenair.be" target="_blank" rel="noopener me" class="tiktok" aria-label="Plenair.be op TikTok"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="full" d="M13 3h2.9c.2 2.2 1.5 3.6 3.6 3.8v2.9c-1.3 0-2.5-.4-3.5-1.1v6.2c0 3.4-2.5 5.7-5.5 5.7S5 18.200 5 15.300c0-3.200 2.700-5.500 6-5.100v3c-1.600-.4-3 .6-3 2.100 0 1.300 1 2.300 2.400 2.300 1.600 0 2.600-1 2.600-2.800z"/></svg></i></a></div></div></div>
+<div id="regering"><svg viewBox="10 10 580 340" aria-hidden="true"><g class="blocks"><path d="M18.0 294.9A282.0 282.0 0 0 1 43.8 182.2L101.9 209.0A218.0 218.0 0 0 0 82.0 296.1Z"/><path d="M48.2 173.1A282.0 282.0 0 0 1 120.2 82.7L161.0 132.0A218.0 218.0 0 0 0 105.3 201.9Z"/><path d="M128.2 76.4A282.0 282.0 0 0 1 232.3 26.2L247.7 88.4A218.0 218.0 0 0 0 167.2 127.1Z"/><path d="M242.2 24.0A282.0 282.0 0 0 1 357.8 24.0L344.7 86.6A218.0 218.0 0 0 0 255.3 86.6Z"/><path d="M367.7 26.2A282.0 282.0 0 0 1 471.8 76.4L432.8 127.1A218.0 218.0 0 0 0 352.3 88.4Z"/><path d="M479.8 82.7A282.0 282.0 0 0 1 551.8 173.1L494.7 201.9A218.0 218.0 0 0 0 439.0 132.0Z"/><path d="M556.2 182.2A282.0 282.0 0 0 1 582.0 294.9L518.0 296.1A218.0 218.0 0 0 0 498.1 209.0Z"/><path d="M101.1 294.7A199.0 199.0 0 0 1 135.9 187.4L185.4 221.3A139.0 139.0 0 0 0 161.0 296.3Z"/><path d="M142.2 178.8A199.0 199.0 0 0 1 233.5 112.4L253.5 169.0A139.0 139.0 0 0 0 189.8 215.3Z"/><path d="M243.6 109.2A199.0 199.0 0 0 1 356.4 109.2L339.4 166.7A139.0 139.0 0 0 0 260.6 166.7Z"/><path d="M366.5 112.4A199.0 199.0 0 0 1 457.8 178.8L410.2 215.3A139.0 139.0 0 0 0 346.5 169.0Z"/><path d="M464.1 187.4A199.0 199.0 0 0 1 498.9 294.7L439.0 296.3A139.0 139.0 0 0 0 414.6 221.3Z"/></g><g class="desk"><rect x="222" y="272" width="156" height="21" rx="3"/><rect x="243" y="301" width="114" height="38" rx="3"/><path d="M289 272C287 244 298 231 318 222"/><circle cx="323" cy="217" r="14"/></g></svg></div></div></section>
+<main class="wrap" id="main" tabindex="-1"><p id="loading" role="status">Parlementsgegevens laden…</p>
+<section id="home" hidden></section><div id="explore" hidden></div><div id="layout" hidden>
+<div id="tools" hidden><div class="bar"><div id="levels"></div><button type="button" id="filter" class="button" aria-controls="panel" aria-expanded="false"><i data-i="sliders"></i> Filters <span id="filterNum"></span></button></div>
+<div id="tags"></div></div>
+<section id="panel" class="box" aria-labelledby="panelTitel" hidden><h2 id="panelTitel">Filters</h2><div id="lawOptions" hidden><label id="kindLabel">Initiatief<select id="kind"><option value="">Alle teksten</option><option>Voorstel</option><option>Ontwerp</option></select></label><label>Beslissing<select id="decision"><option value="">Alle beslissingen</option><option>Aangenomen</option><option>Verworpen</option></select></label><label>Stemcijfers<select id="numbers"><option value="">Alle uitslagen</option><option value="yes">Met stemcijfers</option><option value="no">Zonder stemcijfers</option></select></label><label>Vergadering<select id="venue"><option value="">Alle vergaderingen</option><option>Plenair</option><option>Commissie</option></select></label></div>
+<div id="extras" hidden><label>Thema<select id="lawtheme"></select></label><label hidden><select id="stage"><option value=""></option><option>ingediend</option><option>commissie</option><option>plenair</option><option>aangenomen</option><option>gestopt</option></select></label><label>Fractie van indiener<select id="partyfilter"></select></label><a href="#themas" class="button">Alle thema’s</a></div>
+<div id="filters" hidden>
+<label>Vergadering<select id="type"><option value="">Alle vergaderingen</option><option>Plenair</option><option>Commissie</option></select></label>
+<label>Vanaf<input type="date" id="start"></label><label>Tot en met<input type="date" id="end"></label>
+<label>Volgorde<select id="sort"><option value="">Nieuwste eerst</option><option value="old">Oudste eerst</option></select></label>
+</div>
+<button type="button" class="subtle" data-reset>Alles wissen</button></section>
+<section aria-label="Resultaten"><div id="title"></div><div id="list"></div></section><aside id="side" aria-label="Meer over deze lijst"></aside></div>
+<section id="fiche" aria-label="Dossier" hidden></section>
+<section id="about" hidden>
+<div class="overgrid">
+<nav class="toc" aria-labelledby="tocTitel"><h2 id="tocTitel">Onderwerpen</h2>
+<ol>
+<li><a href="#over-kort">In het kort</a></li>
+<li><a href="#over-bronnen">Waar komen de gegevens vandaan?</a></li>
+<li><a href="#over-tellen">Hoe tellen we?</a></li>
+<li><a href="#over-zoeken">Beter zoeken</a></li>
+<li><a href="#over-beperkingen">Wat ontbreekt er?</a></li>
+<li><a href="#over-fout">Een fout melden</a></li>
+<li><a href="#over-privacy">Privacy, bewaren en delen</a></li>
+<li><a href="#over-toegankelijk">Bediening en leesbaarheid</a></li>
+</ol><button type="button" class="subtle" id="allesBij">Toon alles op één pagina</button></nav>
+<div class="overtekst">
+
+<section class="box prose" id="over-kort"><h2 tabindex="-1">In het kort</h2>
+<p>Wie kaart de problemen bij De Lijn aan? Welke vragen krijgt de minister over pensioenen? Plenair.be maakt het werk van parlementsleden doorzoekbaar.</p>
+<dl class="feiten">
+<div><dt>Onafhankelijk</dt><dd>Een eigen initiatief, zonder officiële band met de parlementen.</dd></div>
+<div><dt>Drie parlementen</dt><dd>De Kamer, het Vlaams Parlement en de Belgische leden van het Europees Parlement. <a href="#taken">Wie beslist wat?</a></dd></div>
+<div><dt>Officiële bronnen</dt><dd>We linken naar het verslag of de fiche. <a href="#over-bronnen">Bekijk alle bronnen</a>.</dd></div>
+<div><dt>Niet volledig</dt><dd>We tonen een selectie. <a href="#over-beperkingen">Lees wat er ontbreekt</a>.</dd></div>
+</dl></section>
+
+<section class="box prose" id="over-bronnen"><h2 tabindex="-1">Waar komen de gegevens vandaan?</h2>
+<table class="bronnen"><caption>Bronnen per onderdeel</caption>
+<thead><tr><th scope="col">Onderdeel</th><th scope="col">Bron</th><th scope="col">Periode of datum</th></tr></thead>
+<tbody>
+<tr><th scope="row">Vragen in de Kamer</th><td><a href="https://github.com/partijgedragbe/dekamer-data">Partijgedrag België</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) en de vergaderverslagen van <a href="https://www.dekamer.be/">de Kamer</a></td><td>56e zittingsperiode</td></tr>
+<tr><th scope="row">Vragen in het Vlaams Parlement</th><td><a href="https://www.vlaamsparlement.be/nl/parlementair-werk/dossiers/dossiers/open-data">Vlaams Parlement, Open Data</a></td><td>Vanaf september 2024</td></tr>
+<tr><th scope="row">Federale wetgeving</th><td>Plenaire verslagen en dossierfiches van de Kamer</td><td>Verslagen 130 tot en met @@laatsteplenaire@@, fiches 56K1870 tot en met 56K@@laatstedossier@@</td></tr>
+<tr><th scope="row">Vlaamse wetgeving</th><td>Basisdocumenten bij de openbare vergaderingen</td><td>Vanaf september 2024</td></tr>
+<tr><th scope="row">Stemcijfers</th><td>Naamstemmingen in de Kamerverslagen, stemtabellen van het Vlaams Parlement</td><td>Zoals bij de wetgeving</td></tr>
+<tr><th scope="row">Europees Parlement</th><td><a href="https://data.europarl.europa.eu/">Europees Parlement, Open Data</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) voor stemmingen, dossiers, debatten en leden</td><td>Van januari tot en met @@europastand@@</td></tr>
+<tr><th scope="row">Video’s</th><td>De Kamer, het YouTube-kanaal van het Vlaams Parlement en het Europees Parlement</td><td>Per vergadering, bij Europa per stemming</td></tr>
+<tr><th scope="row">Parlementsleden</th><td>Ledenlijsten van <a href="https://www.dekamer.be/kvvcr/showpage.cfm?section=/depute&amp;language=nl&amp;cfm=/site/wwwcfm/depute/cvlist54.cfm">de Kamer</a> en <a href="https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-in-het-Vlaams-Parlement">het Vlaams Parlement</a></td><td>Geraadpleegd op @@ledenlijst@@</td></tr>
+<tr><th scope="row">Ministers</th><td>Belgium.be en Vlaanderen.be</td><td>Geraadpleegd op 21 december 2026</td></tr>
+<tr><th scope="row">Begroting</th><td>Eurostat voor de jaarrekeningen, de bevolking en het bbp, ramingen bij de begrotingsaanpassing voor Vlaanderen</td><td>Staat bij elke grafiek</td></tr>
+</tbody></table>
+<h3>Hoe recent zijn de vragen?</h3>
+<div id="coverage"></div>
+<p>We kijken overdag op vaste tijdstippen of de parlementen iets nieuws publiceerden. Lopende dossiers komen om de beurt aan bod. Het parlement publiceert verslagen en stemmingen vaak pas uren of dagen na de vergadering. Een geopende pagina vernieuwt zichzelf als er nieuwe gegevens zijn en je niet aan het zoeken bent of een dossier leest.</p>
+<details id="over-kamer"><summary><span><b>Meer over de gegevens van de Kamer</b>Dataset, licentie en recentere vergaderingen.</span></summary>
+<p>Bronnen zijn de <a href="https://www.dekamer.be/">Belgische Kamer van volksvertegenwoordigers</a> en <a href="https://github.com/partijgedragbe/dekamer-data">Partijgedrag België</a>, <em lang="en">Belgian Chamber of Representatives Open Data: questions and speeches</em>, versie 2026-11, <a href="https://doi.org/10.5281/zenodo.23956627">doi.org/10.5281/zenodo.23956627</a>. De samenstelling valt onder <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>We gebruiken de Nederlandstalige onderwerpen, namen, datums en nummers uit de 56e zittingsperiode. Bij gebundelde vragen vermeldt de dataset de namen en onderwerpen apart. Voor recentere vergaderingen, die nog niet in die dataset zitten, lezen we dezelfde gegevens uit de gepubliceerde vergaderverslagen van de Kamer. De bronlink opent het vergaderverslag.</p>
+<p>De trefwoorden bij een dossier komen uit EuroVoc, de woordenlijst van de Europese Unie. Zo tonen we ze ook in het Frans, Duits en Engels.</p>
+</details>
+<details id="over-vlaams"><summary><span><b>Meer over de gegevens van het Vlaams Parlement</b>Groepering, video’s en fractienamen.</span></summary>
+<p>Bron is het <a href="https://www.vlaamsparlement.be/nl/parlementair-werk/dossiers/dossiers/open-data">Vlaams Parlement, Open Data</a>. We groeperen behandelde actuele vragen en vragen om uitleg per journaallijn van openbare, afgelopen vergaderingen. We tonen elke vraag één keer, laten het inleidende ‘over’ weg en linken naar de individuele fiches. Video’s openen de hele vergadering. Fractienamen volgen de gegevens uit de API en kunnen afwijken van de naam op de vergaderdatum.</p></details>
+</section>
+
+<section class="box prose" id="over-tellen"><h2 tabindex="-1">Hoe tellen we?</h2>
+<p>Per rubriek staat hier de belangrijkste regel. Open een rubriek voor de volledige uitleg.</p>
+<button type="button" class="button" id="allesOpen" aria-expanded="false">Alles openen</button>
+<details id="over-vragen"><summary><span><b>Vragen</b>Eén kaart is één bespreking, ook als er meerdere vragen samen kwamen.</span></summary>
+<p>Soms behandelen politici meerdere vragen samen. Je ziet dan één van de titels en kunt alle onderwerpen openen. We tellen een vraagsteller één keer per bespreking, ook als die meerdere vragen stelde.</p>
+<p>Schriftelijk gemarkeerde vragen van de Kamer zijn uitgesloten. Interpellaties tellen niet mee.</p></details>
+<details id="over-wetgeving"><summary><span><b>Wetsvoorstellen en wetsontwerpen</b>Een voorstel komt van parlementsleden, een ontwerp doorgaans van de regering.</span></summary>
+<p>De selectie omvat federale wetsvoorstellen en wetsontwerpen en Vlaamse voorstellen en ontwerpen van decreet. De federale selectie volgt de gevonden dossierverwijzingen in de plenaire verslagen en de beschikbare fiches. De Vlaamse selectie volgt de basisdocumenten bij de openbare vergaderingen.</p>
+<p>We kozen zelf nog enkele andere dossiers van de Kamer, omdat we er een bericht over plaatsten. Daar zitten ook voorstellen van resolutie bij. Een resolutie is een vraag of een standpunt van de Kamer, geen wet. Deze dossiers tellen niet mee in het weekoverzicht, de ranglijst en ‘Wie stemt met wie?’.</p>
+<p>De Kamer kan de titel aanpassen na goedkeuring. De indeling volgt het oorspronkelijke documenttype.</p>
+<p>De samenvatting bij een dossier komt uit het officiële document dat bij de start is ingediend. Ze is dus geschreven door de indieners of door de regering, niet door ons. Lange samenvattingen korten we in. Niet elk document heeft er een.</p>
+<p>De trefwoorden, de documenten en de datum van publicatie in het Belgisch Staatsblad komen van de dossierfiche. Een aangenomen tekst zonder die datum is nog niet gepubliceerd, of de fiche vermeldt het nog niet.</p></details>
+<details id="over-stemmingen"><summary><span><b>Stemmingen</b>We tellen enkel de aanneming of verwerping van een volledige tekst.</span></summary>
+<p>Een stemming is hier een uitdrukkelijke aanneming of verwerping van een tekst op een dossierfiche. Amendementen, moties en procedurestemmingen vallen buiten deze telling. De naamstemmingen over amendementen staan wel op de pagina van het dossier. Een dossierstap kan meerdere commissies groeperen. Een commissie kan een tekst goedkeuren vóór de plenaire vergadering erover beslist.</p>
+<p>De stemcijfers komen uit gekoppelde naamstemmingen in de Kamerverslagen en stemtabellen van het Vlaams Parlement. Soms laat de Kamer een uitslag ook voor de volgende dossiers gelden. Die staat dan bij elk van die dossiers. Noemen de fiche en het verslag een verschillende dag, dan volgen we het verslag.</p>
+<p>We hebben voor een deel van de commissiebeslissingen vanaf oktober 2026 ook de eindstemming uit het verslag overgenomen. Cijfers voor gewest en gemeenschap staan apart. Waar cijfers ontbreken, tonen we alleen de beslissing.</p></details>
+<details id="over-europa"><summary><span><b>Europees Parlement</b>We tonen de hoofdstemmingen van 2026 en hoe de 22 Belgen stemden.</span></summary>
+<p>Een hoofdstemming beslist over een volledige tekst. Stemmingen over een deel van de tekst of over een amendement staan op de pagina van het dossier. Alleen stemmingen met naam staan erbij, want bij handopsteking of een geheime stemming is niet bekend wie wat stemde.</p>
+<p>De Nederlandse titels zijn korte vertalingen van Plenair.be. De officiële titel staat op de pagina van het dossier. ‘Niet gestemd’ betekent dat de bron geen stem vermeldt. Dat zegt niets over de reden. Bij elke stemming staat ook een link naar HowTheyVote.eu, een onafhankelijke site die dezelfde stemmingen toont.</p>
+<p>De Belgische partij is die van de meest recente gegevens. ‘Anders dan de fractie’ betekent dat een lid anders stemde dan de meeste stemmende leden van zijn Europese fractie.</p></details>
+<details id="over-video"><summary><span><b>Video’s bij stemmingen</b>We koppelen elke stemming aan de vergadering waarin ze plaatsvond.</span></summary>
+<p>Bij de Kamer volgt de video uit het nummer van het vergaderverslag. Je opent de hele vergadering en kiest in de inhoudstafel het dossier of de stemmingen. Voor commissies van de Kamer hebben we nog geen videolink.</p>
+<p>Bij het Vlaams Parlement volgt de video uit de agenda van de vergadering. Kwam een dossier op één dag in meerdere vergaderingen aan bod, dan tonen we ze allemaal. Vinden we geen rechtstreekse video, dan linken we naar de pagina van de vergadering.</p>
+<p>Bij het Europees Parlement start de video een minuut voor het tijdstip van de stemming.</p></details>
+<details id="over-zetels"><summary><span><b>Zetels, partijen en politieke families</b>Zo delen we de zetels in bij een stemming en in de regeringsteller.</span></summary>
+<p>De zetels volgen de ledenlijst van @@ledenlijst@@. Een regeringspartij is een partij met een minister in de huidige regering. Die indeling tonen we alleen bij stemmingen sinds de start van die regering.</p>
+<p>In de Kamer vormen Ecolo en Groen samen één fractie. Bij ‘Partij’ tonen we ze apart. In het Vlaams Parlement vallen partij en fractie samen.</p>
+<p>De politieke familie is de fractie waarin een partij in het Europees Parlement zit, volgens de <a href="https://www.results.elections.europa.eu/nl/uitsplitsing-nationale-partijen-politieke-fractie/2024-2029/percentages/">indeling van het Europees Parlement voor 2024-2029</a>. Ze zegt niet hoe links of rechts een partij is. De Belgische Europarlementsleden delen we in volgens hun eigen fractie. Les Engagés zit daar bij Renew Europe, samen met MR en Anders. Partijen zonder zetel in het Europees Parlement en onafhankelijke leden krijgen geen familie.</p></details>
+<details id="over-week"><summary><span><b>Weekoverzicht</b>Een week loopt van maandag tot en met zondag.</span></summary>
+<p>‘Meest verdeeld’ betekent het kleinste verschil tussen de stemmen voor en tegen. De fractie is die van de huidige ledenlijst.</p>
+<p>Stemt de Kamer over een voorstel tot verwerping, dan betekent een ja-stem dat het lid het wetsvoorstel wil verwerpen. We vermelden dat er telkens bij. De korte koppen zijn van Plenair.be, de officiële titel staat op de pagina van het dossier.</p></details>
+<details id="over-stemgedrag"><summary><span><b>Wie stemt met wie?</b>Het standpunt van een fractie is wat de meeste van haar stemmende leden deden.</span></summary>
+<p>Bij een gelijke stand heeft een fractie geen standpunt. We vergelijken alleen plenaire stemmingen over een volledige tekst met een bruikbare namenlijst, volgens de huidige ledenlijst. Onafhankelijke leden tellen we niet als fractie.</p>
+<p>Een lid dat anders stemde dan de meeste fractiegenoten, vermelden we alleen als de fractie met minstens drie leden stemde. Dat kan een bewuste keuze zijn, maar ook een vergissing of een stemafspraak met een afwezig lid. <a href="#stemgedrag">Naar Wie stemt met wie?</a></p></details>
+<details id="over-stemtest"><summary><span><b>Stemtest</b>Hetzelfde antwoord telt als één punt, een onthouding als een half.</span></summary>
+<p>De stemtest legt je teksten voor waarover het parlement echt stemde. We kozen en schreven de stellingen zelf, na vergelijking met de tekst waarover gestemd werd. Ze gaan over stemmingen waar de fracties verdeeld waren.</p>
+<p>Het resultaat is geen stemadvies. Je antwoorden verlaten je browser niet. <a href="#stemtest">Naar de stemtest</a></p></details>
+<details id="over-zittingen"><summary><span><b>Zittingen</b>De kalender bundelt vragen, agenda’s en beslissingen per commissie of per dag.</span></summary>
+<p>De naam van een federale commissie komt uit de kop van het vergaderverslag. Vergaderen commissies samen, dan staat de vergadering bij elk van hen. De federale vergaderverslagen volgen de vragenindex en de reeks 56 PLEN 130–@@laatsteplenaire@@. Bij meerdere zittingen op dezelfde datum staan de besluiten van die dag samen.</p>
+<p>Van oudere plenaire vergaderingen van de Kamer staan er enkele bij: die waarin een dossier aan bod kwam dat we zelf uitkozen.</p></details>
+<details id="over-leden"><summary><span><b>Parlementsleden en ranglijst</b>De fractie is die van de ledenlijst van @@ledenlijst@@.</span></summary>
+<p>Namen zijn gekoppeld na normalisatie van accenten en leestekens. Alleen naamstemmingen met gecontroleerde groepstotalen zijn opgenomen. Twee Vlaamse stemgroepen kunnen dezelfde personen bevatten.</p>
+<p>De <a href="#ranglijst">ranglijst</a> telt vraagbesprekingen en wetgevende dossiers van de huidige leden. Wie later instapte of een deel van de periode minister was, staat vanzelf lager.</p></details>
+<details id="over-ministers"><summary><span><b>Ministers</b>We tellen de besprekingen waarin een vraag aan die minister gericht was.</span></summary>
+<p>We tellen sinds de start van de regering. Een bespreking met meerdere ministers telt bij elk van hen. Wetsontwerpen staan op naam van de hele regering en zijn niet per minister opgesplitst. De namen en bevoegdheden komen van Belgium.be en Vlaanderen.be.</p></details>
+<details id="over-begroting"><summary><span><b>Begroting</b>De drie reeksen (België, federaal, Vlaams) kun je niet optellen.</span></summary>
+<p>De jaarrekeningen komen van Eurostat. De verdeling van de uitgaven verschijnt later dan de totalen. Voor het laatste jaar tonen we daarom soms de verdeling van het jaar ervoor. Het federale niveau is de centrale overheid zonder de aparte socialezekerheidsfondsen. De Vlaamse cijfers zijn ramingen bij de begrotingsaanpassing. De links bij de grafieken verwijzen naar de afzonderlijke bronnen.</p><p>Bij <a href="#jouw-begroting">Jouw begroting</a> verdeel je zelf het geld. De domeinen zijn groepen van Eurostat, die samen met de rente alle uitgaven dekken. Je kunt per domein hoogstens het dubbele van vandaag kiezen. Je keuzes verlaten je browser niet, tenzij je zelf de link deelt.</p></details>
+</section>
+
+<section class="box prose" id="over-zoeken"><h2 tabindex="-1">Beter zoeken</h2>
+<p>Op de startpagina doorzoek je vragen, stemmingen, wetgeving en leden. Je kunt zoeken op titels, trefwoorden, namen, fracties, het parlement en referentienummers.</p>
+<table class="bronnen"><caption>Zoektips</caption>
+<thead><tr><th scope="col">Je wilt</th><th scope="col">Typ dit</th><th scope="col">Je krijgt</th></tr></thead>
+<tbody>
+<tr><th scope="row">Meerdere woorden</th><td><kbd>pensioen leraar</kbd></td><td>Alleen resultaten met alle woorden</td></tr>
+<tr><th scope="row">Een vaste woordgroep</th><td><kbd>"De Lijn"</kbd></td><td>Letterlijk deze woorden na elkaar</td></tr>
+<tr><th scope="row">Een woord uitsluiten</th><td><kbd>pensioen -ambtenaren</kbd></td><td>Pensioen, zonder ambtenaren</td></tr>
+<tr><th scope="row">Ook commissienamen</th><td><kbd>justitie commissie</kbd></td><td>Ook de namen van commissies tellen mee</td></tr>
+</tbody></table>
+<p>Gebruik in de rubriek <a href="#stemmingen">Stemmingen</a> de filter Vergadering voor alle beslissingen in commissie of in de plenaire vergadering.</p>
+<p>Thema’s volgen een vaste lijst trefwoorden in titels. Eén bespreking kan bij meerdere thema’s horen of nergens bij passen.</p></section>
+
+<section class="box prose" id="over-beperkingen"><h2 tabindex="-1">Wat ontbreekt er?</h2>
+<p><strong>Controleer het oorspronkelijke verslag voor je iets deelt.</strong></p>
+<ul>
+<li><b>De selectie is onvolledig.</b> Dat geldt zeker voor wetgeving. De brongegevens kunnen fouten of ontbrekende vergaderingen bevatten.</li>
+<li><b>Aantallen zeggen niets over kwaliteit.</b> Veel vragen of dossiers betekent niet dat iemand beter werkt.</li>
+<li><b>Een ontbrekende stem betekent niet dat iemand afwezig was.</b></li>
+<li><b>De kalender is geen volledige agenda.</b></li>
+<li><b>Niet alles is vertaald.</b> Vragen, samenvattingen en officiële titels tonen we zoals de bron ze publiceert. De Kamer doet dat in het Nederlands en het Frans, het Vlaams Parlement alleen in het Nederlands, het Europees Parlement in alle vier de talen. Een nieuw dossier krijgt pas later een vertaalde korte titel. Onze vertalingen zijn geen officiële teksten.</li>
+<li><b>De parlementen kun je niet zomaar vergelijken.</b> Ze hebben verschillende procedures en publicatiedatums.</li>
+</ul></section>
+
+<section class="box prose" id="over-fout"><h2 tabindex="-1">Een fout melden</h2>
+<p>Klopt er iets niet op Plenair.be? Stuur ons een privébericht (DM) op een van deze kanalen. Dan kijken we het na.</p>
+<div class="socials meld" id="meldkanalen"></div>
+<h3>Zet dit in je bericht</h3>
+<ul>
+<li><b>Welke pagina.</b> Kopieer de link of geef het dossiernummer.</li>
+<li><b>Wat er niet klopt.</b> Eén zin volstaat.</li>
+<li><b>Een bron, als je die hebt.</b> Bijvoorbeeld het verslag van de vergadering.</li>
+</ul>
+<p>Staat de fout ook in het officiële verslag of op de fiche? Dan moet het parlement ze verbeteren. Onze pagina past zich daarna vanzelf aan.</p></section>
+
+<section class="box prose" id="over-privacy"><h2 tabindex="-1">Privacy, bewaren en delen</h2>
+<ul>
+<li><b>Geen trackers.</b> Deze versie gebruikt er geen.</li>
+<li><b>Je voorkeuren blijven bij jou.</b> Je keuzes, zoals taal, kleur en tekstgrootte, en je bladwijzers blijven in deze browser op dit toestel.</li>
+<li><b>Delen.</b> Je kunt elke bespreking als afbeelding downloaden. Na publicatie kun je ook een link naar de bespreking kopiëren.</li>
+</ul></section>
+
+<section class="box prose" id="over-toegankelijk"><h2 tabindex="-1">Bediening en leesbaarheid</h2>
+<ul>
+<li><b>Grotere tekst.</b> Kies bovenaan bij Tekst een van de drie groottes. De instelling van je browser werkt ook.</li>
+<li><b>Donkere modus.</b> Zet die bovenaan aan of uit.</li>
+<li class="winteruitleg"><b>Sneeuw.</b> In de winter sneeuwt het op de startpagina. Met de knop Sneeuw zet je dat uit.</li>
+<li><b>Toetsenbord.</b> Ga met <kbd>Tab</kbd> van link naar link. De eerste Tab toont ‘Naar de inhoud’, zodat je het menu overslaat. Met <kbd>/</kbd> spring je naar het zoekveld.</li>
+<li><b>Links.</b> Titels die je kunt openen, zijn onderstreept. Wat je al las, krijgt een andere kleur. Elk dossier heeft een eigen pagina. Die kun je ook in een nieuw tabblad openen.</li>
+<li><b>Vier talen.</b> Kies bovenaan NL, FR, DE of EN. De menu’s, de uitleg en de korte titels zijn vertaald door Plenair.be.</li>
+<li><b>Verdwaald?</b> Bovenaan zie je waar je bent. Onderaan elke pagina staat een overzicht van alle pagina’s.</li>
+</ul></section>
+<nav id="deelnav" aria-label="Vorige en volgende deel"></nav>
+</div></div></section>
+</main>
+<section class="followband" aria-label="Sociale media"><div class="wrap"><div><h2>Volg Plenair.be</h2><p>Stemmingen, vragen en clips uit het parlement.</p></div><div class="socials"><a href="https://www.instagram.com/plenair.be/" target="_blank" rel="noopener me" class="instagram"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="full" cx="16.9" cy="7.1" r="1.1"/></svg></i><span><b>Instagram</b>@plenair.be</span></a><a href="https://www.facebook.com/profile.php?id=61596847297787" target="_blank" rel="noopener me" class="facebook"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="full" d="M13.6 21v-7.6h2.6l.45-3.1H13.6V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1C16.5 4.05 15.6 4 14.6 4c-2.4 0-4 1.4-4 4v2.3H7.9v3.1h2.7V21z"/></svg></i><span><b>Facebook</b>Plenair.be</span></a><a href="https://www.youtube.com/@plenair-be" target="_blank" rel="noopener me" class="youtube"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="full" d="M10 9l5 3-5 3z"/></svg></i><span><b>YouTube</b>@plenair-be</span></a><a href="https://www.tiktok.com/@plenair.be" target="_blank" rel="noopener me" class="tiktok"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="full" d="M13 3h2.9c.2 2.2 1.5 3.6 3.6 3.8v2.9c-1.3 0-2.5-.4-3.5-1.1v6.2c0 3.4-2.5 5.7-5.5 5.7S5 18.200 5 15.300c0-3.200 2.700-5.500 6-5.100v3c-1.600-.4-3 .6-3 2.100 0 1.300 1 2.300 2.400 2.300 1.600 0 2.600-1 2.600-2.800z"/></svg></i><span><b>TikTok</b>@plenair.be</span></a></div></div></section>
+<footer><div class="wrap"><h2>Alle pagina’s</h2><div class="kaart"><div><h3>Vragen</h3><ul><li><a href="#vragen">Alle vragen</a></li><li><a href="#politici">Vraagstellers</a></li><li><a href="#cijfers">Vragen in cijfers</a></li></ul></div><div><h3>Stemmingen</h3><ul><li><a href="#stemmingen">Alle stemmingen</a></li><li><a href="#stemoverzicht">Wie stemde wat?</a></li><li><a href="#stemgedrag">Wie stemt met wie?</a></li><li><a href="#stemtest">Stemtest</a></li></ul></div><div><h3>Wetgeving</h3><ul><li><a href="#wetsvoorstellen">Wetsvoorstellen</a></li><li><a href="#wetsontwerpen">Wetsontwerpen</a></li><li><a href="#commissies">Commissies</a></li><li><a href="#themas">Thema’s</a></li><li><a href="#taken">Wie beslist wat?</a></li></ul></div><div><h3>Europa</h3><ul><li><a href="#europees">Europees Parlement</a></li><li><a href="#eu-wetten">Europese wetten</a></li><li><a href="#eu-leden">Belgische leden</a></li><li><a href="#eu-belgie">Europa in onze wetten</a></li></ul></div><div><h3>Politici</h3><ul><li><a href="#leden">Parlementsleden</a></li><li><a href="#ministers">Ministers</a></li><li><a href="#ranglijst">Ranglijst</a></li></ul></div><div><h3>Agenda en meer</h3><ul><li><a href="#week">Weekoverzicht</a></li><li><a href="#zittingen">Zittingen</a></li><li><a href="#begroting">Begroting</a></li><li><a href="#jouw-begroting">Jouw begroting</a></li><li><a href="#bewaard">Bewaard</a></li><li><a href="#over">Over Plenair en bronnen</a></li><li><a href="#over-fout">Een fout melden</a></li></ul></div></div><div class="voet"><span>Plenair.be, onafhankelijk parlementair overzicht</span><span data-fresh hidden></span><a href="#top">Naar boven</a></div></div></footer>
+<div role="status" id="toast" hidden></div><div role="status" class="vh" id="melding"></div><button type="button" id="newdata" hidden>Er zijn nieuwe gegevens <b>Vernieuwen</b></button>
+<noscript><p class="wrap box">Deze site heeft JavaScript nodig om de gegevens te doorzoeken. Zonder JavaScript kun je terecht bij de bronnen zelf: <a href="https://www.dekamer.be/">de Kamer</a> en <a href="https://www.vlaamsparlement.be/">het Vlaams Parlement</a>.</p></noscript>
+<script type="application/octet-stream" id="payload-europa">@@europa@@</script>
+<script type="application/octet-stream" id="payload">@@payload@@</script>
+<script>
+'use strict';
+async function start(){
+ // De gegevens staan samengedrukt in de pagina zelf, elk deel in een eigen blok.
+ async function pakUit(tekst){
+  const ruw=atob(tekst.trim()),bytes=new Uint8Array(ruw.length);for(let i=0;i<ruw.length;i++)bytes[i]=ruw.charCodeAt(i);
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ }
+ const blok1=id=>{const el=document.getElementById(id),t=el.textContent;el.remove();return pakUit(t)};
+ const [[rows,laws,indexData,commissions,summaries,meer],EU,PAKKET]=await Promise.all([blok1('payload'),blok1('payload-europa'),window.taalPakket?window.taalPakket.then(t=>t&&pakUit(t)).catch(()=>null):null]);
+ const gevraagd=document.documentElement.dataset.taal;
+ if(gevraagd&&!PAKKET){const h=document.documentElement;delete h.dataset.taal;h.lang='nl-BE';h.classList.remove('wacht')}
+ for(const [id,naam,partij,fractie] of EU.leden)indexData.members.push([3,naam,partij,'https://www.europarl.europa.eu/meps/'+(document.documentElement.dataset.taal||'nl')+'/'+id,fractie,naam]);
+ @@talen.js@@
+ @@parliament.js@@
+ @@dossier.js@@
+ @@explore.js@@
+ @@koppen.js@@
+ @@wetgeving.js@@
+ @@week.js@@
+ @@zetels.js@@
+ @@gedrag.js@@
+ @@stemtest.js@@
+ @@begroting.js@@
+ @@eigen.js@@
+ @@home.js@@
+ @@live.js@@
+ @@app.js@@
+ $('loading').remove();
+}
+start().catch(e=>{
+ console.error(e);
+ document.getElementById('loading').textContent='De gegevens konden niet laden. Open het volledige bestand in een recente versie van Chrome, Edge, Safari of Firefox.';
+});
+</script></body></html>
