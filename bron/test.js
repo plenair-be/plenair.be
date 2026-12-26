@@ -275,7 +275,7 @@ const tests={
  async fout(b){
   // Een fout melden: via de socials die een privébericht aannemen, te vinden vanaf elk dossier en onderaan elke pagina.
   for(const [taal,kop] of [['','Een fout melden'],['fr','Signaler une erreur'],['de','Einen Fehler melden'],['en','Report a mistake']]){
-   const p=await open(b,'#K1590',taal==='de'?390:1200,900,false,taal);ok(await p.$('footer a[href="#over-fout"]'),'link in de voettekst '+taal);
+   const p=await open(b,'#K1590',taal==='de'?390:1200,900,false,taal);ok(await p.$('footer a[href="#over-fout"]'),'link in de voettekst '+taal);ok(await p.$$eval('footer a[href="https://github.com/plenair-be/plenair.be"],#over-kort a[href="https://github.com/plenair-be/plenair.be"]',l=>l.length)===2,'links naar de broncode '+taal);
    await p.click('.meldfout a');await sleep(350);ok((await p.staat()).hash==='#over-fout','link vanaf een dossier '+taal);
    ok((await p.text('#over-fout h2')).trim()===kop,'kop '+taal+': '+await p.text('#over-fout h2'));
    const l=await p.$$eval('#meldkanalen a',a=>a.filter(x=>x.getClientRects().length).map(x=>[x.className,x.href,x.innerText.trim()]));

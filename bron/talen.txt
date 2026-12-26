@@ -2329,6 +2329,21 @@ En haut, vous voyez où vous êtes. En bas de chaque page se trouve un aperçu d
 Oben sehen Sie, wo Sie sind. Unten auf jeder Seite steht eine Übersicht aller Seiten.
 At the top you see where you are. At the bottom of every page is an overview of all pages.
 
+Open broncode
+Code source ouvert
+Offener Quellcode
+Open source code
+
+Iedereen kan nakijken hoe de site werkt. <0>Bekijk de broncode</0>.
+Chacun peut vérifier comment le site fonctionne. <0>Voir le code source</0>.
+Alle können nachprüfen, wie die Website funktioniert. <0>Quellcode ansehen</0>.
+Anyone can check how the site works. <0>View the source code</0>.
+
+Broncode op GitHub
+Code source sur GitHub
+Quellcode auf GitHub
+Source code on GitHub
+
 Een fout melden
 Signaler une erreur
 Einen Fehler melden
