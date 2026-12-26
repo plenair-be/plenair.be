@@ -1,0 +1,23 @@
+# Inloggegevens van de hosting: nooit online zetten
+upload.xml
+
+# Gebouwde site en beelden
+uit/
+weekpost/
+
+# Opgehaalde bronbestanden en pakketten
+bron/cache/
+bron/ep/
+bron/kamer/
+bron/law/
+bron/libs/
+bron/ref/
+node_modules/
+
+# Werkbestanden van het verversen
+bron/vorige/
+bron/stand.json
+bron/bezig.json
+bron/ververs.lock
+bron/ververs.log
+__pycache__/

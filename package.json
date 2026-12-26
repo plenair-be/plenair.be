@@ -1,0 +1,13 @@
+{
+  "name": "plenair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stemmingen, wetsvoorstellen en vragen in de Kamer, het Vlaams Parlement en het Europees Parlement",
+  "scripts": {
+    "build": "python bron/build.py --html",
+    "test": "node bron/test.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.16.0"
+  }
+}
