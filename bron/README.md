@@ -115,7 +115,7 @@ De site bestaat in het Nederlands, Frans, Duits en Engels. De lezer kiest bovena
 - EuroVoc, de meertalige woordenlijst van de Europese Unie, Publicatiebureau van de Europese Unie, https://op.europa.eu/en/web/eu-vocabularies
 - Partijgedrag België, *Belgian Chamber of Representatives Open Data: questions and speeches*, versie 2026-11, https://doi.org/10.5281/zenodo.23956627 en https://github.com/partijgedragbe/dekamer-data. De samenstelling valt onder https://creativecommons.org/licenses/by/4.0/. Alleen onderwerpen en namen, zonder transcripties of schriftelijk gemarkeerde vragen.
 - Bij elke Europese stemming staat een link naar https://howtheyvote.eu/, een onafhankelijke site met dezelfde stemmingen.
-- Van partijgedrag.be zijn alleen ideeën en data gebruikt. De code daar valt onder GPL-3.0: neem ze niet over. Van openkamer.be zijn alleen ideeën gebruikt, geen teksten, data of code.
+- Van partijgedrag.be zijn alleen ideeën en data gebruikt. De code daar valt onder GPL-3.0: neem ze niet over.
 
 De selectie van dossiers is niet volledig. De telling van stemuitslagen en de lijst met gekoppelde leden kunnen verschillen. De fractie is die van de ledenlijst op de peildatum, niet die op de dag van de stemming. Details staan op de pagina Over Plenair.
 
